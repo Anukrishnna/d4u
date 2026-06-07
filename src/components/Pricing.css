@@ -1,0 +1,49 @@
+.pricing{
+
+width:min(92%,1400px);
+
+margin:auto;
+
+padding:220px 0;
+
+text-align:center;
+
+border-top:1px solid var(--border);
+
+}
+
+.pricing h2{
+
+font-family:'Oswald';
+
+font-size:clamp(3rem,6vw,5rem);
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.pricing span{
+
+color:var(--yellow);
+
+}
+
+.pricing p{
+
+max-width:600px;
+
+margin:40px auto;
+
+color:var(--muted);
+
+line-height:1.8;
+
+}
+
+.pricing button{
+
+margin-top:20px;
+
+}

@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+
+@import './variables.css';
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--bg);
+color:white;
+font-family:'Inter',sans-serif;
+overflow-x:hidden;
+}
+
+body::before{
+
+content:'';
+
+position:fixed;
+inset:0;
+
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+
+background-size:60px 60px;
+
+pointer-events:none;
+
+z-index:-1;
+
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+ul{
+list-style:none;
+}
+
+button{
+font-family:'Inter';
+}
+
+/* Lenis */
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+body{
+  overflow-x:hidden;
+}
+
+/* Better image behavior */
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+/* Better buttons */
+
+button{
+  transition:all .3s ease;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+section{
+
+scroll-margin-top:120px;
+
+}
