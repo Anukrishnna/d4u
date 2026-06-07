@@ -1,35 +1,57 @@
 .marquee{
 
-background:var(--yellow);
+  background: var(--yellow);
 
-overflow:hidden;
+  overflow: hidden;
 
-white-space:nowrap;
-margin-top: 80px;
+  padding: 18px 0;
 
-padding:18px 0;
-color: black;
+  margin-top: 80px;
+
+  color: black;
 
 }
 
 .track{
 
-display:inline-block;
+  display: flex;
 
-min-width:200%;
+  align-items: center;
 
-font-weight:700;
+  gap: 80px;
 
-animation:scroll 20s linear infinite;
+  width: max-content;
+
+  font-weight: 700;
+
+  animation: scroll 20s linear infinite;
+
+}
+
+.track span{
+
+  white-space: nowrap;
+
+  position: relative;
+
+}
+
+.track span::after{
+
+  content: "♦";
+
+  margin-left: 80px;
 
 }
 
 @keyframes scroll{
 
-to{
+  from{
+    transform: translateX(0);
+  }
 
-transform:translateX(-50%);
-
-}
+  to{
+    transform: translateX(-50%);
+  }
 
 }

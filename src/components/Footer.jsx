@@ -74,7 +74,7 @@ for ambitious FMCG companies.
 
 <li>WhatsApp</li>
 
-<li>Start a Project →</li>
+<li id="start">Start a Project →</li>
 
 </ul>
 
@@ -85,7 +85,7 @@ for ambitious FMCG companies.
 <div className="footer-bottom">
 
 <p>
-©2026 D4U Studio
+©2026 D4U Studio . All rights Reserved
 </p>
 
 <div className="footer-links">

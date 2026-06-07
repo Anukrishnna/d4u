@@ -20,17 +20,21 @@ gap:80px;
 
 border:1px solid var(--border);
 
+margin-top: 25px;
+
 padding:15px 20px;
 
 display:inline-block;
 
-color:#999;
+color:#f3eded;
 
 letter-spacing:3px;
 
 font-size:.85rem;
 
 margin-bottom:40px;
+
+background-color: black;
 
 }
 
