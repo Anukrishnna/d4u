@@ -1,0 +1,134 @@
+.viewer {
+
+  position: fixed;
+  inset: 0;
+
+  background:
+  rgba(5,5,5,.98);
+
+  backdrop-filter: blur(20px);
+
+  z-index: 9999;
+
+  overflow-y: auto;
+
+  animation: slideUp .5s ease;
+
+}
+
+@keyframes slideUp {
+
+  from {
+
+    transform: translateY(100%);
+
+  }
+
+  to {
+
+    transform: translateY(0);
+
+  }
+
+}
+
+.viewer-content {
+
+  width: min(92%,1200px);
+
+  margin: auto;
+
+  padding: 80px 0;
+
+}
+
+.viewer h1 {
+
+  font-size: clamp(2.5rem,5vw,5rem);
+  margin-bottom: 20px;
+
+}
+
+.viewer p {
+
+  color: #aaa;
+  max-width: 700px;
+  margin-bottom: 40px;
+
+}
+
+.viewer-swiper {
+
+  width: 100%;
+  height: 75vh;
+
+}
+
+.viewer-swiper img {
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+}
+
+.close-btn {
+
+  position: fixed;
+
+  top: 25px;
+  right: 35px;
+
+  width: 60px;
+  height: 60px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f4c614;
+
+  color: black;
+
+  font-size: 2rem;
+
+  cursor: pointer;
+
+  z-index: 10000;
+
+}
+
+.viewer .swiper-button-next,
+.viewer .swiper-button-prev {
+
+  color: #f4c614 !important;
+
+}
+
+.viewer .swiper-pagination-bullet {
+
+  background: white !important;
+
+}
+
+.viewer .swiper-pagination-bullet-active {
+
+  background: #f4c614 !important;
+
+}
+
+@media(max-width:768px){
+
+  .viewer-content{
+
+    padding:100px 0 40px;
+
+  }
+
+  .viewer-swiper{
+
+    height:50vh;
+
+  }
+
+}

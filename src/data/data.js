@@ -1,3 +1,55 @@
+import branding1 from "../assets/works/branding/Bottle Mockup1.png";
+import branding2 from "../assets/works/branding/cafe bobae.png";
+import branding3 from "../assets/works/branding/cafe cito.jpg";
+import branding4 from "../assets/works/branding/cafecito2.png";
+
+import packaging1 from "../assets/works/packaging/1.png";
+import packaging2 from "../assets/works/packaging/2.png";
+import packaging3 from "../assets/works/packaging/coffee cup.png";
+import packaging4 from "../assets/works/packaging/package21.png";
+import packaging5 from "../assets/works/packaging/mokeup2.png";
+
+export const works = [
+
+{
+title:"Branding",
+
+cover:branding1,
+
+description:
+"Logo systems, identity and complete brand development.",
+
+images:[
+branding1,
+branding2,
+branding3,
+branding4
+]
+
+},
+
+{
+title:"Packaging",
+
+cover:packaging1,
+
+description:
+"FMCG packaging designed for shelf impact and recall.",
+
+images:[
+packaging1,
+packaging2,
+packaging3,
+packaging4
+]
+
+}
+
+];
+
+
+
+
 export const services = [
 {
 title:"Branding",

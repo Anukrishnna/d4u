@@ -10,6 +10,8 @@ import Process from "./components/Process";
 import Pricing from "./components/Pricing";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Works from "./components/Works";
+
 
 function App() {
 
@@ -53,6 +55,8 @@ useEffect(() => {
         <Marquee />
 
         <Services />
+
+        <Works />
 
         <About />
 

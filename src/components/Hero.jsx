@@ -55,7 +55,7 @@ market recall.
 
 <button
   className="secondary-btn"
-  onClick={() => scrollToSection("services")}
+  onClick={() => scrollToSection("works")}
 >
   View Work
 </button>
