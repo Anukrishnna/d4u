@@ -130,6 +130,8 @@ font-weight:600;
 
 background:var(--yellow);
 color:black;
+border: none;
+border-radius: 50px;
 
 }
 
@@ -141,8 +143,10 @@ transform:translateY(-3px);
 
 .email-btn{
 
-border:1px solid var(--border);
-color:white;
+border:1px solid var(--yellow);
+background-color: black;
+border-radius: 50px;
+color:var(--yellow);
 
 }
 

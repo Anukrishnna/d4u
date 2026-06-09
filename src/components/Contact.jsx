@@ -55,7 +55,7 @@ function Contact() {
 
       <form
         className="contact-form"
-        action="https://formsubmit.co/livexc42@gmail.com"
+        action="https://formsubmit.co/d4ubranding@gmail.com"
         method="POST"
       >
 
@@ -87,7 +87,7 @@ function Contact() {
         <input
           type="hidden"
           name="_next"
-          value="http://localhost:5173/"
+          value="https://d4u-coral.vercel.app/"
         />
 
 

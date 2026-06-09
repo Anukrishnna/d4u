@@ -1,8 +1,14 @@
 import "./Pricing.css";
+import { useState } from "react";
+import PricingModal from "./PricingModal";
 
-function Pricing(){
+function Pricing() {
+
+const [showPricing,setShowPricing]=useState(false);
 
 return(
+
+<>
 
 <section className="pricing" id="pricing">
 
@@ -12,28 +18,39 @@ PRICING
 
 <h2>
 
-BRAND PACKAGES STARTING FROM
+FIND THE RIGHT 
 
-<span>₹25,000</span>
+<span> START</span>
 
 </h2>
 
 <p>
 
-No bloated agency overhead.
-Focused engagement,
-clear deliverables,
-measurable outcomes.
+Whether you're launching, rebranding or
+scaling, we have packages built for every
+stage of growth.
+Every project is customized based on
+your goals, scope and requirements.
 
 </p>
 
-<button className="primary-btn">
+<button
+className="primary-btn"
+onClick={()=>setShowPricing(true)}
+>
 
-Get Custom Quote →
+View Packages →
 
 </button>
 
 </section>
+
+<PricingModal
+show={showPricing}
+close={()=>setShowPricing(false)}
+/>
+
+</>
 
 )
 

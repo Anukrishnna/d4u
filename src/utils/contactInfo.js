@@ -1,6 +1,6 @@
 export const WHATSAPP_NUMBER = "918848470350";
 
-export const EMAIL_ADDRESS = "hello@d4ustudio.in";
+export const EMAIL_ADDRESS = "d4ubranding@gmail.com";
 
 export const whatsappLink = () =>
   `https://wa.me/${WHATSAPP_NUMBER}`;

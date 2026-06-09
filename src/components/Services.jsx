@@ -1,9 +1,10 @@
+
 import "./Services.css";
 import { services } from "../data/data";
 
-function Services(){
+function Services() {
 
-return(
+return (
 
 <section className="services" id="services">
 
@@ -22,7 +23,7 @@ WHAT WE DO
 SERVICES THAT
 
 <span>
-MOVE PRODUCT.
+DRIVE GROWTH.
 </span>
 
 </h2>
@@ -31,8 +32,9 @@ MOVE PRODUCT.
 
 <p>
 
-Every engagement starts with a business
-problem. Design is how we solve it.
+Every project starts with a business challenge.
+Strategy and design are the tools we use to
+build brands that attract, convert and grow.
 
 </p>
 
@@ -41,6 +43,7 @@ problem. Design is how we solve it.
 <div className="service-grid">
 
 {
+
 services.map((item,index)=>(
 
 <div className="service-card" key={index}>
@@ -48,31 +51,36 @@ services.map((item,index)=>(
 <div className="circle"></div>
 
 <h3>
+
 {item.title}
+
 </h3>
 
 <p>
+
 {item.desc}
+
 </p>
 
 <span>
 
-Not just design.
-Built to increase sales.
+{item.tag}
 
 </span>
 
 </div>
 
 ))
+
 }
 
 </div>
 
 </section>
 
-)
+);
 
 }
 
 export default Services;
+

@@ -10,67 +10,42 @@ import { scrollToSection } from "../utils/scrollToSection";
 
 import {
   FaInstagram,
-  FaLinkedinIn,
-  FaBehance,
   FaWhatsapp,
   FaEnvelope
 } from "react-icons/fa";
 
 function Footer() {
-
   return (
-
     <footer>
 
       <div className="footer-top">
+
+        {/* LEFT */}
 
         <div className="footer-about">
 
           <img
             src="/logo.png"
-            width={180}
             alt="D4U"
+            className="footer-logo"
           />
 
-          <p>
+          <div className="footer-address">
 
-            We build brands that sell.
-            Strategy, packaging and growth
-            for ambitious FMCG companies.
+            <p>Kollam, Kerala, PIN: 691516</p>
 
-          </p>
+            <p>Ph: 88484 70350</p>
 
-          <div className="socials">
-
-            <a
-              href="https://www.instagram.com/d4u_designs?igsh=amw5cDJ4bnpvYmxm"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <FaInstagram />
-            </a>
-
-            <a
-              href="#"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <FaLinkedinIn />
-            </a>
-
-            <a
-              href="#"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <FaBehance />
-            </a>
+            <p>d4ubranding@gmail.com</p>
 
           </div>
 
         </div>
 
-        <div>
+
+        {/* SERVICES */}
+
+        <div className="footer-column">
 
           <h4>SERVICES</h4>
 
@@ -88,7 +63,10 @@ function Footer() {
 
         </div>
 
-        <div>
+
+        {/* CONTACT */}
+
+        <div className="footer-column">
 
           <h4>CONTACT</h4>
 
@@ -124,6 +102,22 @@ function Footer() {
 
             <li>
 
+              <a
+                href="https://www.instagram.com/d4u_designs?igsh=amw5cDJ4bnpvYmxm"
+                target="_blank"
+                rel="noreferrer"
+              >
+
+                <FaInstagram />
+
+                Instagram
+
+              </a>
+
+            </li>
+
+            <li>
+
               <button
                 id="start"
                 onClick={() => scrollToSection("contact")}
@@ -140,6 +134,7 @@ function Footer() {
         </div>
 
       </div>
+
 
       <div className="footer-bottom">
 
@@ -180,9 +175,7 @@ function Footer() {
       </div>
 
     </footer>
-
   );
-
 }
 
 export default Footer;

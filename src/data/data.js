@@ -51,25 +51,36 @@ packaging6
 
 
 
-
 export const services = [
+
 {
-title:"Branding",
-desc:"Logo, identity, brand strategy"
+title:"Brand Strategy & Identity",
+desc:"More than design—building brands that earn trust, create demand and drive revenue.",
+tag:"Built for growth."
 },
+
 {
-title:"Packaging Design",
-desc:"Shelf impact, FMCG-focused"
+title:"Packaging Designs",
+desc:"Packaging engineered for shelf impact, stronger recall and higher conversions.",
+tag:"Built for conversions."
 },
+
 {
-title:"Social Media & Marketing",
-desc:"Content + growth systems"
+title:"Marketing & Growth",
+desc:"Content and campaigns designed to turn attention into customers and customers into advocates.",
+tag:"Built to scale."
 },
+
 {
-title:"Rebranding & Consulting",
-desc:"Fix weak brands, rebuild equity"
+title:"Brand Consulting & Rebranding",
+desc:"Transforming brands with strategy-first solutions that improve performance and accelerate growth.",
+tag:"Built for long-term value."
 }
+
 ];
+
+
+
 
 export const stats = [
 {
