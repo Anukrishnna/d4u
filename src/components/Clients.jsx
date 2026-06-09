@@ -8,12 +8,12 @@ function Clients() {
     <section className="clients" id="clients">
 
       <div className="section-label">
-        TRUSTED BY
+        OUR CLIENTS
       </div>
 
       <h2>
-        BRANDS WE'VE
-        <span>WORKED WITH.</span>
+        MORE THAN 25+ 
+        <span>TRUSTED CLIENTS.</span>
       </h2>
 
       <div className="clients-image">
