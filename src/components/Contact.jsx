@@ -1,5 +1,10 @@
 import "./Contact.css";
 import { FaWhatsapp, FaEnvelope } from "react-icons/fa";
+import {
+  whatsappLink,
+  emailLink,
+  EMAIL_ADDRESS
+} from "../utils/contactInfo";
 
 function Contact() {
   return (
@@ -29,17 +34,17 @@ function Contact() {
         <div className="contact-actions">
 
         <a
-            href="https://wa.me/919999999999"
-            target="_blank"
-            rel="noreferrer"
-            className="whatsapp-btn"
+          href={whatsappLink()}
+          target="_blank"
+          rel="noreferrer"
+          className="whatsapp-btn"
         >
             <FaWhatsapp />
             Chat on WhatsApp
         </a>
 
         <a
-            href="mailto:hello@d4ustudio.in"
+            href={emailLink()}
             className="email-btn"
         >
             <FaEnvelope />

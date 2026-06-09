@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect,useState } from "react";
 import Lenis from "lenis";
 
 import Navbar from "./components/Navbar";
@@ -11,9 +11,12 @@ import Pricing from "./components/Pricing";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import Works from "./components/Works";
+import Clients from "./components/Clients";
 
 
 function App() {
+
+ const [showWorks, setShowWorks] = useState(false);
 
 useEffect(() => {
 
@@ -21,6 +24,8 @@ useEffect(() => {
     duration:1.2,
     smoothWheel:true,
   });
+
+ 
 
   let rafId;
 
@@ -50,17 +55,19 @@ useEffect(() => {
 
       <main>
 
-        <Hero />
+        <Hero setShowWorks={setShowWorks} />
+
+        {showWorks && <Works />}
 
         <Marquee />
 
         <Services />
 
-        <Works />
-
         <About />
 
         <Process />
+
+        <Clients />
 
         <Pricing />
 

@@ -1,126 +1,187 @@
 import "./Footer.css";
 
 import {
+  whatsappLink,
+  emailLink,
+  EMAIL_ADDRESS
+} from "../utils/contactInfo";
 
-FaInstagram,
-FaLinkedinIn,
-FaBehance
+import { scrollToSection } from "../utils/scrollToSection";
 
+import {
+  FaInstagram,
+  FaLinkedinIn,
+  FaBehance,
+  FaWhatsapp,
+  FaEnvelope
 } from "react-icons/fa";
 
 function Footer() {
 
-return (
+  return (
 
-<footer>
+    <footer>
 
-<div className="footer-top">
+      <div className="footer-top">
 
-<div className="footer-about">
+        <div className="footer-about">
 
-<h1>D4U</h1>
+          <img
+            src="/logo.png"
+            width={180}
+            alt="D4U"
+          />
 
-<p>
+          <p>
 
-We build brands that sell.
-Strategy, packaging and growth
-for ambitious FMCG companies.
+            We build brands that sell.
+            Strategy, packaging and growth
+            for ambitious FMCG companies.
 
-</p>
+          </p>
 
-<div className="socials">
+          <div className="socials">
 
-<a href="#">
-<FaInstagram />
-</a>
+            <a
+              href="https://www.instagram.com/d4u_designs?igsh=amw5cDJ4bnpvYmxm"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaInstagram />
+            </a>
 
-<a href="#">
-<FaLinkedinIn />
-</a>
+            <a
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaLinkedinIn />
+            </a>
 
-<a href="#">
-<FaBehance />
-</a>
+            <a
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaBehance />
+            </a>
 
-</div>
+          </div>
 
-</div>
+        </div>
 
-<div>
+        <div>
 
-<h4>SERVICES</h4>
+          <h4>SERVICES</h4>
 
-<ul>
+          <ul>
 
-<li>Branding</li>
+            <li>Branding</li>
 
-<li>Packaging Design</li>
+            <li>Packaging Design</li>
 
-<li>Social Media</li>
+            <li>Social Media</li>
 
-<li>Rebranding</li>
+            <li>Rebranding</li>
 
-</ul>
+          </ul>
 
-</div>
+        </div>
 
-<div>
+        <div>
 
-<h4>CONTACT</h4>
+          <h4>CONTACT</h4>
 
-<ul>
+          <ul className="footer-contact">
 
-<li>hello@d4ustudio.in</li>
+            <li>
 
-<li>WhatsApp</li>
+              <a href={emailLink()}>
 
-<li id="start">Start a Project →</li>
+                <FaEnvelope />
 
-</ul>
+                {EMAIL_ADDRESS}
 
-</div>
+              </a>
 
-</div>
+            </li>
 
-<div className="footer-bottom">
+            <li>
 
-<p>
-©2026 D4U Studio . All rights Reserved
-</p>
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noreferrer"
+              >
 
-<div className="footer-links">
+                <FaWhatsapp />
 
-<button
-onClick={() => scrollToSection("services")}
->
-Services
-</button>
+                WhatsApp
 
-<button
-onClick={() => scrollToSection("process")}
->
-Process
-</button>
+              </a>
 
-<button
-onClick={() => scrollToSection("about")}
->
-About
-</button>
+            </li>
 
-<button
-onClick={() => scrollToSection("contact")}
->
-Contact
-</button>
+            <li>
 
-</div>
+              <button
+                id="start"
+                onClick={() => scrollToSection("contact")}
+              >
 
-</div>
+                Start a Project →
 
-</footer>
+              </button>
 
-)
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div className="footer-bottom">
+
+        <p>
+
+          ©2026 D4U Studio. All rights reserved.
+
+        </p>
+
+        <div className="footer-links">
+
+          <button
+            onClick={() => scrollToSection("services")}
+          >
+            Services
+          </button>
+
+          <button
+            onClick={() => scrollToSection("process")}
+          >
+            Process
+          </button>
+
+          <button
+            onClick={() => scrollToSection("about")}
+          >
+            About
+          </button>
+
+          <button
+            onClick={() => scrollToSection("contact")}
+          >
+            Contact
+          </button>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+  );
 
 }
 

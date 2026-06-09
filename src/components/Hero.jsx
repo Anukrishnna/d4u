@@ -2,83 +2,103 @@ import "./Hero.css";
 import { motion } from "framer-motion";
 import { scrollToSection } from "../utils/scrollToSection";
 
-function Hero() {
+function Hero({ setShowWorks }) {
 
-return (
+  const handleViewWork = () => {
 
-<section className="hero" id="home">
+    setShowWorks(true);
 
-<div className="hero-left">
+    setTimeout(() => {
 
-<div className="hero-tag">
-● PACKAGING • BRANDING • DIGITAL GROWTH
-</div>
+      document
+        .getElementById("works")
+        ?.scrollIntoView({
+          behavior: "smooth"
+        });
 
+    }, 100);
 
+  };
 
-<motion.h1
-initial={{opacity:0,y:100}}
-animate={{opacity:1,y:0}}
-transition={{
-duration:1,
-ease:"easeOut"
-}}
->
+  return (
 
-WE DON'T DESIGN.
+    <section className="hero" id="home">
 
-<span>
-WE BUILD BRANDS
-</span>
+      <div className="hero-left">
 
-THAT SELL.
+        <div className="hero-tag">
 
-</motion.h1>
+          <span>● PACKAGING </span>
 
-<p>
+          <span>• BRANDING</span>
 
-FMCG-focused brand strategy,
-packaging and digital growth —
-engineered for shelf performance and
-market recall.
+          <span>• DIGITAL GROWTH</span>
 
-</p>
+        </div>
 
-<div className="hero-buttons">
+        <motion.h1
+          initial={{ opacity: 0, y: 100 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 1,
+            ease: "easeOut"
+          }}
+        >
 
-<button
-  className="primary-btn"
-  onClick={() => scrollToSection("contact")}
->
-  Get Your Brand Audit →
-</button>
+          WE DON'T DESIGN.
 
-<button
-  className="secondary-btn"
-  onClick={() => scrollToSection("works")}
->
-  View Work
-</button>
+          <span>
+            WE BUILD BRANDS
+          </span>
 
-</div>
+          THAT SELL.
 
-</div>
+        </motion.h1>
 
-<div className="hero-right">
+        <p>
 
-<div className="square square1"></div>
+          FMCG-focused brand strategy,
+          packaging and digital growth —
+          engineered for shelf performance and
+          market recall.
 
-<div className="square square2"></div>
+        </p>
 
-<div className="logo-big">
-D4U
-</div>
+        <div className="hero-buttons">
 
-</div>
+          <button
+            className="primary-btn"
+            onClick={() => scrollToSection("contact")}
+          >
+            Get Your Brand Audit →
+          </button>
 
-</section>
+          <button
+            className="secondary-btn"
+            onClick={handleViewWork}
+          >
+            View Work
+          </button>
 
-)
+        </div>
+
+      </div>
+
+      <div className="hero-right">
+
+        <div className="square square1"></div>
+
+        <div className="square square2"></div>
+
+        <div className="logo-big">
+          D4U
+        </div>
+
+      </div>
+
+    </section>
+
+  );
 
 }
 
