@@ -55,3 +55,11 @@ transition:.5s;
 transform:scale(1.02);
 
 }
+
+.section-label{
+    color: var(--yellow);
+    letter-spacing: 6px;
+    font-size: .9rem;
+
+    margin-bottom: 28px; /* increase/decrease this */
+}

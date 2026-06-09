@@ -91,7 +91,7 @@ function Hero({ setShowWorks }) {
         <div className="square square2"></div>
 
         <div className="logo-big">
-          D4U
+        <img src="logo.png"></img>
         </div>
 
       </div>

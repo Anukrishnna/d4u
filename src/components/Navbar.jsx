@@ -11,7 +11,7 @@ function Navbar() {
         className="logo"
         onClick={() => scrollToSection("home")}
       >
-        D4U
+      <img src="logo.png" width={200} height={100}></img>
       </div>
 
       <nav>
