@@ -9,7 +9,7 @@ desc:"Logo Design • Identity System • Guidelines"
 },
 
 {
-name:"Complete Branding",
+name:"Complete Branding package",
 price:"₹35,000",
 desc:"Brand Strategy • Identity • Packaging"
 },
