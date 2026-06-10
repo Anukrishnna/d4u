@@ -1,86 +1,92 @@
-
 import "./Services.css";
 import { services } from "../data/data";
 
 function Services() {
 
-return (
+  return (
 
-<section className="services" id="services">
+    <section className="services" id="services">
 
-<div className="services-top">
+      {/* Heading */}
 
-<div>
+      <div className="services-heading">
 
-<div className="section-tag">
+        <div className="heading-line"></div>
 
-WHAT WE DO
+        <div className="heading-box">
+          SERVICES
+        </div>
 
-</div>
+        <div className="heading-line"></div>
 
-<h2>
+      </div>
 
-SERVICES THAT
 
-<span>
-DRIVE GROWTH.
-</span>
+      {/* Cards */}
 
-</h2>
+      <div className="service-grid">
 
-</div>
+        {
 
-<p>
+          services.map((service,index)=>(
 
-Every project starts with a business challenge.
-Strategy and design are the tools we use to
-build brands that attract, convert and grow.
+            <div className="service-card" key={index}>
 
-</p>
+              <h3>
 
-</div>
+                {service.title}
 
-<div className="service-grid">
+              </h3>
 
-{
+              <ul>
 
-services.map((item,index)=>(
+                {
 
-<div className="service-card" key={index}>
+                  service.items.map((item,i)=>(
 
-<div className="circle"></div>
+                    <li key={i}>
 
-<h3>
+                      • {item}
 
-{item.title}
+                    </li>
 
-</h3>
+                  ))
 
-<p>
+                }
 
-{item.desc}
+              </ul>
 
-</p>
+            </div>
 
-<span>
+          ))
 
-{item.tag}
+        }
 
-</span>
+      </div>
 
-</div>
 
-))
+      {/* Bottom Text */}
 
-}
+      <div className="services-bottom">
 
-</div>
+        <h2>
 
-</section>
+          BUSINESS GROWTH CONSULTING
 
-);
+        </h2>
+
+        <p>
+
+          Beyond design and marketing, we help brands make better business decisions through market insights, positioning and growth strategies. Every recommendation is focused on improving visibility, customer trust and long-term business growth.
+
+        </p>
+
+      </div>
+
+    </section>
+
+  );
 
 }
 
 export default Services;
-

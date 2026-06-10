@@ -16,14 +16,8 @@ function Works() {
   return (
     <section className="works" id="works">
 
-      <div className="section-label">
-        OUR WORK
-      </div>
-
-      <h2>
-        WORK THAT
-        <span>DRIVES RESULTS.</span>
-      </h2>
+      
+      
 
       <div className="works-grid">
 

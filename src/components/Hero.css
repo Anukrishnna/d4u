@@ -1,84 +1,61 @@
-.hero{
 
-min-height:100vh;
+.hero{
 
 width:min(92%,1400px);
 
-margin:auto;
-
-display:grid;
-
-grid-template-columns:1fr 1fr;
-
-align-items:center;
-
-gap:80px;
-
-}
-
-.hero-tag{
-
-border:1px solid var(--border);
-
-margin-top: 25px;
-
-padding:15px 20px;
-
-display:inline-block;
-
-color:#f3eded;
-
-letter-spacing:3px;
-
-font-size:.85rem;
-
-margin-bottom:40px;
-
-
-
-}
-
-.hero h1{
-
-font-family:'Oswald';
-
-font-size:clamp(4rem,9vw,8rem);
-
-line-height:.95;
+margin:10px auto 0;
 
 display:flex;
 
 flex-direction:column;
 
-}
+align-items:center;
 
-.hero h1 span{
+gap:25px;
 
-color:var(--yellow);
-
-}
-
-.hero p{
-
-max-width:600px;
-
-font-size:1.1rem;
-
-line-height:1.8;
-
-color:var(--muted);
-
-margin-top:30px;
+padding-bottom:40px;
 
 }
 
-.hero-buttons{
+.hero-box{
+
+border:1px solid rgba(242,197,19,.2);
+
+background:#0c0c0c;
+
+padding:40px 60px;
 
 display:flex;
 
-gap:20px;
+justify-content:center;
 
-margin-top:40px;
+align-items:center;
+
+gap:25px;
+
+flex-wrap:wrap;
+
+border-radius:20px;
+
+}
+
+.hero-box span{
+
+font-family:'Oswald';
+
+font-size:clamp(1.2rem,2vw,2rem);
+
+letter-spacing:3px;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.hero-box span:hover{
+
+color:var(--yellow);
 
 }
 
@@ -86,99 +63,51 @@ margin-top:40px;
 
 background:var(--yellow);
 
-padding:20px 35px;
+padding:22px 45px;
 
 border:none;
 
-border-radius: 15px;
+border-radius:16px;
 
 font-weight:700;
 
 cursor:pointer;
 
-}
-
-.secondary-btn{
-
-background-color: black;
-
-border:1px solid var(--border);
-
-padding:20px 45px;
-
-color:white;
-
-
-cursor:pointer;
+transition:.3s;
 
 }
 
-.hero-right{
+.primary-btn:hover{
 
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-position:relative;
-
-min-height:600px;
+transform:translateY(-4px);
 
 }
 
-.square{
+@media(max-width:768px){
 
-position:absolute;
+.hero-box{
 
-width:400px;
+padding:30px;
 
-height:400px;
-
-border:1px solid rgba(242,197,19,.15);
+gap:15px;
 
 }
 
-.square2{
+.hero-box span{
 
-transform:rotate(-6deg);
+font-size:1rem;
 
-}
-
-.logo-big{
-
-font-family:'Oswald';
-
-font-size:6rem;
-
-transform:rotate(-15deg);
+letter-spacing:2px;
 
 }
 
-@media(max-width:900px){
+.primary-btn{
 
-.hero{
+width:100%;
 
-grid-template-columns:1fr;
-
-padding-top:80px;
-
-}
-
-.hero-buttons{
-
-flex-direction:column;
+max-width:320px;
 
 }
 
 }
 
-.hero-left{
-
-display:flex;
-
-flex-direction:column;
-
-justify-content:center;
-
-}

@@ -54,33 +54,53 @@ packaging6
 export const services = [
 
 {
-title:"Brand Strategy & Identity",
-desc:"More than design—building brands that earn trust, create demand and drive revenue.",
-tag:"Built for growth."
+title:"BRAND IDENTITY",
+items:[
+"Logo Design",
+"Brand Identity Systems",
+"Color Palette & Typography",
+"Brand Guidelines",
+"Packaging Design",
+"Brand Consultation"
+]
 },
 
 {
-title:"Packaging Designs",
-desc:"Packaging engineered for shelf impact, stronger recall and higher conversions.",
-tag:"Built for conversions."
+title:"DIGITAL MARKETING",
+items:[
+"Social Media Management",
+"Content Strategy",
+"Meta Ads",
+"Google Ads",
+"Google Business Profile Setup",
+"Local SEO"
+]
 },
 
 {
-title:"Marketing & Growth",
-desc:"Content and campaigns designed to turn attention into customers and customers into advocates.",
-tag:"Built to scale."
+title:"CONTENT PRODUCTION",
+items:[
+"Product Photography",
+"Promotional Videos",
+"Reels & Short-form Content",
+"Social Media Creatives",
+"Ad Creatives"
+]
 },
 
 {
-title:"Brand Consulting & Rebranding",
-desc:"Transforming brands with strategy-first solutions that improve performance and accelerate growth.",
-tag:"Built for long-term value."
+title:"WEBSITE DESIGN",
+items:[
+
+"Landing Pages",
+"Portfolio Websites",
+"Business Websites",
+"App Development",
+"Growth Strategy"
+]
 }
 
 ];
-
-
-
 
 export const stats = [
 {

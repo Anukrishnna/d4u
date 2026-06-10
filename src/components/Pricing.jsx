@@ -1,58 +1,168 @@
 import "./Pricing.css";
-import { useState } from "react";
-import PricingModal from "./PricingModal";
+import { quoteLink } from "../utils/contactInfo";
 
 function Pricing() {
 
-const [showPricing,setShowPricing]=useState(false);
+  const packages = [
 
-return(
+    {
+      title: "Brand Identity",
+      price: "₹12,000+",
+      desc: "Logo design, visual identity, brand guidelines and foundational assets."
+    },
 
-<>
+    {
+      title: "Complete Branding",
+      price: "₹35,000+",
+      desc: "Comprehensive branding solutions including identity systems and packaging."
+    },
 
-<section className="pricing" id="pricing">
+    {
+      title: "Social Media Management",
+      price: "₹13,000 / month",
+      desc: "Content planning, creative design and consistent brand communication."
+    },
 
-<div className="section-tag">
-PRICING
+    {
+      title: "Marketing & Content Packages",
+      price: "₹20,000 / month",
+      desc: "Content creation, campaigns and marketing assets designed for growth."
+    },
+
+    {
+      title: "Branding + Marketing Launch Packages",
+      price: "₹40,000+",
+      desc: "Complete launch support combining branding, content and marketing."
+    },
+
+    {
+      title: "Complete Brand Growth Solutions",
+      price: "₹85,000+",
+      desc: "End-to-end branding, marketing and consulting for scaling businesses."
+    }
+
+  ];
+
+  return (
+
+    <section className="pricing" id="pricing">
+
+      <div className="pricing-heading">
+
+        <div className="heading-line"></div>
+
+        <div className="heading-box">
+
+          PRICING
+
+        </div>
+
+        <div className="heading-line"></div>
+
+      </div>
+
+
+      <div className="pricing-grid">
+
+        {
+
+          packages.map((item, index) => (
+
+            <div className="pricing-card" key={index}>
+
+              <h3>
+
+                {item.title}
+
+              </h3>
+
+              <span className="price">
+
+                {item.price}
+
+              </span>
+
+              <p>
+
+                {item.desc}
+
+              </p>
+
+            </div>
+
+          ))
+
+        }
+
+      </div>
+
+
+      <div className="quick-strip">
+
+  <div className="quick-service">
+
+    <span>
+
+      Logo Design
+
+    </span>
+
+    <strong>
+
+      ₹6,000
+
+    </strong>
+
+  </div>
+
+  <div className="strip-divider">
+
+    |
+
+  </div>
+
+  <div className="quick-service">
+
+    <span>
+
+      Social Media Poster
+
+    </span>
+
+    <strong>
+
+      ₹450
+
+    </strong>
+
+  </div>
+
 </div>
 
-<h2>
 
-FIND THE RIGHT 
+      <div className="pricing-bottom">
 
-<span> START</span>
+        <p>
 
-</h2>
+          Every project is customized based on business goals, scope and requirements.
 
-<p>
-
-Whether you're launching, rebranding or
-scaling, we have packages built for every
-stage of growth.
-Every project is customized based on
-your goals, scope and requirements.
-
-</p>
-
-<button
-className="primary-btn"
-onClick={()=>setShowPricing(true)}
+        </p>
+        <a
+  href={quoteLink()}
+  target="_blank"
+  rel="noreferrer"
+  className="quote-btn"
 >
 
-View Packages →
+  Get Your Quote →
 
-</button>
+</a>
 
-</section>
+      </div>
 
-<PricingModal
-show={showPricing}
-close={()=>setShowPricing(false)}
-/>
+    </section>
 
-</>
-
-)
+  );
 
 }
 

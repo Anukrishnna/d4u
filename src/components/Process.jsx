@@ -1,55 +1,112 @@
 import "./Process.css";
-import { processSteps } from "../data/data";
+import { useState } from "react";
 
-function Process(){
+function Process() {
 
-return(
+  const processSteps = [
 
-<section className="process" id="process">
+    {
+      title: "DISCOVER",
+      desc: "Understanding your business, audience, competitors and goals to uncover opportunities for growth."
+    },
 
-<div className="section-tag">
-HOW WE WORK
-</div>
+    {
+      title: "DEFINE",
+      desc: "Creating a clear strategy, positioning and roadmap that aligns with your business objectives."
+    },
 
-<h2>
+    {
+      title: "DESIGN",
+      desc: "Building impactful identities, packaging and communication systems that connect with customers."
+    },
 
-THE PROCESS THAT
+    {
+      title: "DEVELOP",
+      desc: "Producing content, campaigns and digital assets that strengthen your brand presence."
+    },
 
-<span>BUILDS PREMIUM.</span>
+    {
+      title: "DEPLOY",
+      desc: "Launching, optimizing and scaling through continuous improvements and performance analysis."
+    }
 
-</h2>
+  ];
 
-<div className="process-grid">
+  const [active, setActive] = useState(0);
 
-{
-processSteps.map((step,index)=>(
+  return (
 
-<div className="process-card" key={index}>
+    <section className="process" id="process">
 
-<div className="num">
-{step.number}
-</div>
+      <div className="process-heading">
 
-<h3>
-{step.title}
-</h3>
+        <div className="heading-line"></div>
 
-<p>
-{step.desc}
-</p>
+        <div className="heading-box">
 
-<div className="line"></div>
+          OUR PROCESS
 
-</div>
+        </div>
 
-))
-}
+        <div className="heading-line"></div>
 
-</div>
+      </div>
 
-</section>
 
-)
+      <div className="process-box">
+
+        {
+
+          processSteps.map((step, index) => (
+
+            <div className="process-group" key={index}>
+
+              <div
+
+                className={`process-item ${active === index ? "active" : ""}`}
+
+                onMouseEnter={() => setActive(index)}
+
+              >
+
+                {step.title}
+
+              </div>
+
+              {
+
+                index !== processSteps.length - 1 &&
+
+                <span className="process-divider">
+
+                  |
+
+                </span>
+
+              }
+
+            </div>
+
+          ))
+
+        }
+
+      </div>
+
+
+      <div className="process-description">
+
+        <p>
+
+          {processSteps[active].desc}
+
+        </p>
+
+      </div>
+
+    </section>
+
+  );
 
 }
 

@@ -1,100 +1,45 @@
+
 import "./Hero.css";
 import { motion } from "framer-motion";
 import { scrollToSection } from "../utils/scrollToSection";
 
-function Hero({ setShowWorks }) {
-
-  const handleViewWork = () => {
-
-    setShowWorks(true);
-
-    setTimeout(() => {
-
-      document
-        .getElementById("works")
-        ?.scrollIntoView({
-          behavior: "smooth"
-        });
-
-    }, 100);
-
-  };
+function Hero() {
 
   return (
 
     <section className="hero" id="home">
 
-      <div className="hero-left">
+      <motion.div
+        className="hero-box"
+        initial={{opacity:0,y:40}}
+        animate={{opacity:1,y:0}}
+        transition={{duration:1}}
+      >
 
-        <div className="hero-tag">
+        <span>BRANDING</span>
 
-          <span>● PACKAGING </span>
+        <span>|</span>
 
-          <span>• BRANDING</span>
+        <span>DIGITAL MARKETING</span>
 
-          <span>• DIGITAL GROWTH</span>
+        <span>|</span>
 
-        </div>
+        <span>CONSULTING</span>
 
-        <motion.h1
-          initial={{ opacity: 0, y: 100 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: 1,
-            ease: "easeOut"
-          }}
-        >
+        <span>|</span>
 
-          WE DON'T DESIGN.
+        <span>3D</span>
 
-          <span>
-            WE BUILD BRANDS
-          </span>
+      </motion.div>
 
-          THAT SELL.
+      <button
+        className="primary-btn"
+        onClick={()=>scrollToSection("contact")}
+      >
 
-        </motion.h1>
+        Get Your Brand Audit →
 
-        <p>
-
-          FMCG-focused brand strategy,
-          packaging and digital growth —
-          engineered for shelf performance and
-          market recall.
-
-        </p>
-
-        <div className="hero-buttons">
-
-          <button
-            className="primary-btn"
-            onClick={() => scrollToSection("contact")}
-          >
-            Get Your Brand Audit →
-          </button>
-
-          <button
-            className="secondary-btn"
-            onClick={handleViewWork}
-          >
-            View Work
-          </button>
-
-        </div>
-
-      </div>
-
-      <div className="hero-right">
-
-        <div className="square square1"></div>
-
-        <div className="square square2"></div>
-
-        <div className="logo-big">
-        <img src="logo.png"></img>
-        </div>
-
-      </div>
+      </button>
 
     </section>
 
@@ -103,3 +48,4 @@ function Hero({ setShowWorks }) {
 }
 
 export default Hero;
+

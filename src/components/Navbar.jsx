@@ -1,62 +1,72 @@
+
 import "./Navbar.css";
+import { useState } from "react";
 import { scrollToSection } from "../utils/scrollToSection";
+import { HiOutlineMenuAlt3 } from "react-icons/hi";
 
 function Navbar() {
 
-  return (
+const [showMenu,setShowMenu]=useState(false);
 
-    <header className="navbar">
+return(
 
-      <div
-        className="logo"
-        onClick={() => scrollToSection("home")}
-      >
-      <img src="logo.png" width={200} height={100}></img>
-      </div>
+<header className="navbar">
 
-      <nav>
+<div
+className="logo"
+onClick={()=>scrollToSection("home")}
+>
 
-        <button
-          className="nav-link"
-          onClick={() => scrollToSection("services")}
-        >
-          Services
-        </button>
+<img src="/logo.png" alt="D4U"/>
 
-        <button
-          className="nav-link"
-          onClick={() => scrollToSection("process")}
-        >
-          Process
-        </button>
+</div>
 
-        <button
-          className="nav-link"
-          onClick={() => scrollToSection("about")}
-        >
-          About
-        </button>
+<h1 className="brand-name">
 
-        <button
-          className="nav-link"
-          onClick={() => scrollToSection("contact")}
-        >
-          Contact
-        </button>
+D4U DESIGNS
 
-      </nav>
+</h1>
 
-      <button
-        className="audit-btn"
-        onClick={() => scrollToSection("contact")}
-      >
-        Get Brand Audit
-      </button>
+<div
+className="menu-wrapper"
+>
 
-    </header>
+<button
+className="menu-btn"
+onClick={()=>setShowMenu(!showMenu)}
+>
 
-  );
+<HiOutlineMenuAlt3/>
+
+</button>
+
+<div className={`dropdown-menu ${showMenu ? "active" : ""}`}>
+
+<button onClick={()=>scrollToSection("services")}>
+Services
+</button>
+
+<button onClick={()=>scrollToSection("pricing")}>
+Pricing
+</button>
+
+<button onClick={()=>scrollToSection("D4UCelebration")}>
+D4U Celebrations
+</button>
+
+<button onClick={()=>scrollToSection("contact")}>
+Contact us
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+);
 
 }
 
 export default Navbar;
+
