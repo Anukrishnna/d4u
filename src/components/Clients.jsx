@@ -52,7 +52,7 @@ function Clients({setShowWorks}) {
 
 
       </div>
-        <p>
+        <p className="clients-sub">
          With 25+ successful projects delivered, Some of our clients :
         </p>
 
