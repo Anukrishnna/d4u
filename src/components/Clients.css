@@ -157,21 +157,23 @@ height:auto;
 
 .clients{
 
-padding:10px 0;
+padding:1px 0;
 
 }
 
 .clients-text h2{
-
+margin-top: -30px;
 font-size:2rem;
+margin-bottom: -20px;
 
 }
 
 .clients-text p{
-
 font-size:1rem;
 
-
+}
+.clients-image{
+    margin: -40px auto 0;
 }
 
 }

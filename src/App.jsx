@@ -14,6 +14,7 @@ import Works from "./components/Works";
 import Clients from "./components/Clients";
 import WhyChoose from "./components/WhyD4u";
 import D4UCelebration from "./components/D4UCelebration";
+import FloatingIcons from "./components/FloatingIcons";
 
 
 function App() {
@@ -52,7 +53,9 @@ useEffect(() => {
 },[]);
 
   return (
+
     <>
+      <FloatingIcons />
       <Navbar />
 
       <main>

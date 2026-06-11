@@ -242,10 +242,13 @@ font-size:1rem;
 
 @media(max-width:600px){
 
+.process{
+    margin: -80px auto -50px;
+}
+
 .process-box{
 
 padding:30px 20px;
-
 gap:18px;
 
 }

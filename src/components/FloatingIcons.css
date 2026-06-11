@@ -1,0 +1,100 @@
+.floating-icons{
+  position:fixed;
+  right:0;
+  top:50%;
+  transform:translateY(-50%);
+
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+
+  padding:12px 8px 12px 6px;
+
+  /* TRANSPARENT INSIDE */
+  background:transparent;
+
+  /* VISIBLE OUTLINE BOX */
+  border:1px solid rgba(242,197,19,0.5);
+  border-right:none;
+
+  /* smooth curve on left side only */
+  border-radius:26px 0 0 26px;
+
+  z-index:9999;
+
+  /* soft glow (optional but nice) */
+  box-shadow:
+    0 0 10px rgba(242,197,19,0.2);
+}
+
+
+.floating-icons a{
+  width:42px;
+  height:42px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:20px;
+
+  transition:0.25s ease;
+}
+
+/* Email (Gmail style red) */
+.floating-icons .mail-icon{
+  color:#EA4335;
+}
+
+/* WhatsApp green */
+.floating-icons .whatsapp-icon{
+  color:#25D366;
+}
+
+/* Instagram gradient-like pink/purple */
+.floating-icons .instagram-icon{
+  color:#E1306C;
+}
+
+
+.floating-icons a:hover{
+  transform:scale(1.15);
+}
+
+.floating-icons::before{
+  content:"";
+  position:absolute;
+  left:-1px;
+  top:12%;
+  bottom:12%;
+  width:3px;
+
+  background:radial-gradient(
+    circle,
+    rgba(242,197,19,0.7),
+    transparent 70%
+  );
+
+  border-radius:20px;
+  filter:blur(0.5px);
+}
+@media(max-width:768px){
+  .floating-icons{
+    gap:10px;
+    padding:10px 6px;
+  }
+
+  .floating-icons a{
+    width:32px;
+    height:32px;
+    font-size:16px;
+  }
+}
+
+@media(max-width:480px){
+  .floating-icons a{
+    width:28px;
+    height:28px;
+    font-size:14px;
+  }
+}
