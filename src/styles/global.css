@@ -17,6 +17,11 @@ background:var(--bg);
 color:white;
 font-family:'Inter',sans-serif;
 overflow-x:hidden;
+background-color:#0c0c0c;
+  background-image:
+    linear-gradient(rgba(242,197,19,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(242,197,19,0.08) 1px, transparent 1px);
+  background-size:60px 60px;
 }
 
 body::before{
