@@ -269,7 +269,7 @@ flex-wrap:wrap;
 
 .quick-service span{
 
-font-size:1.5rem;
+font-size:clamp(0.6rem, 4.5vw, 1.5rem);
 
 color:#d8d8d8;
 
