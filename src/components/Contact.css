@@ -210,6 +210,24 @@ padding:100px 0;
 
 }
 
+  .contact-to{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    margin-bottom: 15px;
+  }
+
+  .contact-to > *{
+    margin:0 !important;
+    padding:0;
+    line-height:1.2;
+  }
+
+  .contact-to .divider{
+    display:none;
+  }
+
+
 .heading-box{
 
 padding:15px 35px;
@@ -228,6 +246,7 @@ font-size:1.6rem;
 
 gap:18px;
 
+margin-bottom: 0;
 }
 
 }

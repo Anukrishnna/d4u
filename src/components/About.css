@@ -91,15 +91,10 @@ text-justify:inter-word;
 
 margin-top:80px;
 
-font-family:'Oswald';
-
-font-size:clamp(2rem,4vw,4rem);
-
-line-height:1.2;
-
 color:var(--yellow);
 
 max-width:1000px;
+
 
 }
 
@@ -165,13 +160,15 @@ border-radius:40px;
 
 font-size:1rem;
 
-line-height:1.9;
+line-height:1.5;
 
 }
 
 .about-highlight{
 
-font-size:1.5rem;
+font-size:1rem;
+
+line-height:1.5;
 
 margin-top:40px;
 

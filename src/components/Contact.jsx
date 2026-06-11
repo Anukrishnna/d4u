@@ -54,7 +54,7 @@ function Contact() {
           Ph: +91 88484 70350
 
         </p>
-        <span>|</span>
+        <span className="divider">|</span>
         <a
           href={emailLink()}
           className="contact-email"

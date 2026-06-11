@@ -162,4 +162,28 @@ grid-template-columns:repeat(2,1fr);
   .pricing-card:hover{
     transform:none;
   }
+  /* CARD TITLE */
+  .pricing-card h3{
+    font-size:clamp(1.7rem, 5vw, 1.9rem);
+  }
+
+  /* SUB TEXT */
+  .start{
+    font-size:clamp(1.1rem, 3.5vw, 1rem);
+  }
+
+  /* PRICE */
+  .price{
+    font-size:clamp(2.5rem, 7vw, 2.6rem);
+  }
+
+  /* INCLUDES TITLE */
+  .includes h4{
+    font-size:clamp(0.95rem, 3.5vw, 1.1rem);
+  }
+
+  /* INCLUDES LIST ITEMS */
+  .includes li{
+    font-size:clamp(0.85rem, 3.2vw, 0.95rem);
+  }
 }
