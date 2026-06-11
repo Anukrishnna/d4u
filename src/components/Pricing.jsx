@@ -158,7 +158,7 @@ function Pricing() {
   <div className="quick-service">
 
     <span>
-      Social Media Poster
+      Poster Design
     </span>
 
     <strong>

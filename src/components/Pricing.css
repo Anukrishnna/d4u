@@ -180,6 +180,9 @@ grid-template-columns:repeat(2,1fr);
     font-size:clamp(2.3rem, 6vw, 2.6rem);
   }
 
+  .quick-title{
+    font-size: 1.5rem;
+  }
   /* quick strip */
   .quick-strip{
     padding:25px 35px;
@@ -235,11 +238,11 @@ background:#0c0c0c;
 
 .quick-title{
     font-family:'Oswald';
-    font-size:2.5rem;
-    text-align: center;
-    margin: auto;
-    padding-bottom: 35px;
-    color: var(--yellow);
+    font-size:clamp(1.6rem, 4.5vw, 2.5rem);
+    text-align:center;
+    margin:auto;
+    padding-bottom:15px;
+    color:var(--yellow);
 }
 
 .quick-strip{
@@ -261,7 +264,7 @@ flex-wrap:wrap;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 10px; /* reduced spacing */
+  gap: 10px; 
 }
 
 .quick-service span{
