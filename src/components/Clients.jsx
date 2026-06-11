@@ -44,13 +44,17 @@ function Clients({setShowWorks}) {
 
         <h2>
         
-          25+ SUCCESSFUL PROJECTS DELIVERED
+          25+ TRUSTED CLIENTS
 
         </h2>
+        
+
 
 
       </div>
-
+        <p>
+         With 25+ successful projects delivered, Some of our clients :
+        </p>
 
       <div className="clients-image">
 

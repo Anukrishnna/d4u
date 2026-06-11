@@ -83,6 +83,8 @@ background:#0c0c0c;
 }
 
 
+
+
 /* text */
 
 .clients-text{
@@ -109,13 +111,22 @@ color: var(--yellow);
 
 }
 
-.clients-text p{
+p{
 
-font-size:1.15rem;
+font-family:'Oswald';
 
-line-height:1.8;
+font-size:1.55rem;
 
-color:#d8d8d8;
+line-height:0.8;
+
+letter-spacing: 2px;
+
+color:var(--muted);
+
+
+text-align: left;
+
+margin-bottom: 80px;
 
 
 

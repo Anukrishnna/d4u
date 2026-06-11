@@ -89,7 +89,7 @@ border-color:rgba(242,197,19,.4);
 
 font-family:'Oswald';
 
-font-size:1.7rem;
+font-size:1.9rem;
 
 margin-bottom:25px;
 
@@ -103,11 +103,11 @@ display:block;
 
 font-family:'Oswald';
 
-font-size:2.8rem;
+font-size:2.4rem;
 
 color:var(--yellow);
 
-margin-bottom:25px;
+margin-bottom:15px;
 
 }
 
@@ -115,17 +115,19 @@ margin-bottom:25px;
 
 line-height:1.8;
 
+font-size:1.4rem;
+
 color:#d8d8d8;
 
 }
 
+.start{
+    margin-bottom:15px;
+}
 
 /* quick services */
 
-/* quick services */
-
-.quick-strip{
-
+.other-services{
 margin:40px auto 0;
 
 padding:30px 60px;
@@ -140,6 +142,19 @@ border-radius:30px;
 
 background:#0c0c0c;
 
+}
+
+.quick-title{
+    font-family:'Oswald';
+    font-size:2.5rem;
+    text-align: center;
+    margin: auto;
+    padding-bottom: 35px;
+    color: var(--yellow);
+}
+
+.quick-strip{
+
 display:flex;
 
 justify-content:center;
@@ -152,23 +167,17 @@ flex-wrap:wrap;
 
 }
 
-.quick-service{
-
-display:flex;
-
-flex-direction:column;
-
-align-items:center;
-
-text-align:center;
-
-gap:10px;
-
+.quick-service {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px; /* reduced spacing */
 }
 
 .quick-service span{
 
-font-size:1.1rem;
+font-size:1.5rem;
 
 color:#d8d8d8;
 

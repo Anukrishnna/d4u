@@ -14,7 +14,7 @@ display:flex;
 
 align-items:center;
 
-margin-bottom:80px;
+margin-bottom:60px;
 
 }
 
@@ -63,6 +63,32 @@ width:250px;
 height:auto;
 
 margin-bottom:35px;
+
+}
+
+.contacts-top{
+
+max-width:1000px;
+
+margin:30px 0;
+
+text-align: left;
+
+
+
+}
+
+.contacts-top h2{
+
+font-family:'Oswald';
+
+font-size:clamp(2.5rem,4vw,4rem);
+
+letter-spacing:4px;
+
+color:var(--yellow);
+
+margin-bottom:55px;
 
 }
 

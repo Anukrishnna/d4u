@@ -5,7 +5,25 @@ function Footer() {
 
   return (
 
-    <footer className="footer">
+    <footer >
+
+      <div className="footer-top">
+
+        <h2>
+
+          BUILD. BRAND. GROW. 
+
+        </h2>
+
+        <p>
+
+          Beyond design and marketing, we help brands make better business decisions through market insights, positioning and growth strategies. Every recommendation is focused on improving visibility, customer trust and long-term business growth.
+
+        </p>
+
+      </div>
+
+      <div className="footer">
 
       <p>
 
@@ -39,6 +57,7 @@ function Footer() {
           Contact
         </button>
 
+      </div>
       </div>
 
     </footer>

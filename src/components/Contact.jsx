@@ -34,7 +34,15 @@ function Contact() {
 
       <div className="contact-content">
 
-        
+        <div className="contacts-top">
+
+        <h2>
+
+          LET'S BUILD A BRAND THAT WINS 
+
+        </h2>
+
+        </div>
 
         <h2>
 

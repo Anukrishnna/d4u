@@ -75,6 +75,7 @@ function Pricing() {
                 {item.title}
 
               </h3>
+              <p className="start">starting from</p>
 
               <span className="price">
 
@@ -96,47 +97,43 @@ function Pricing() {
 
       </div>
 
+<div className="other-services">
 
-      <div className="quick-strip">
+  
+  <div className="quick-title">
+    OTHER SERVICES
+  </div>
+<div className="quick-strip">
+
 
   <div className="quick-service">
 
     <span>
-
       Logo Design
-
     </span>
 
     <strong>
-
       ₹6,000
-
     </strong>
 
   </div>
 
   <div className="strip-divider">
-
     |
-
   </div>
 
   <div className="quick-service">
 
     <span>
-
       Social Media Poster
-
     </span>
 
     <strong>
-
       ₹450
-
     </strong>
 
   </div>
-
+</div>
 </div>
 
 

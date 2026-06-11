@@ -34,7 +34,7 @@ We specialize in FMCG brands, cafés, restaurants, startups, and local businesse
 
 <div className="about-highlight">
 
-Build brands that look better.
+Build brands that look better, communicate better, and perform better. 
 
 </div>
 

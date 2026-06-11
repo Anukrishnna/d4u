@@ -16,21 +16,22 @@ function D4UCelebration() {
 
       </h2>
 
-      <div className="celebration-list">
+     <div className="celebration-section">
 
-        <span>SAVE-THE-DATE</span>
+  <p className="celebration-text">
+    Capturing life's most important moments
+  </p>
 
-        <span>VIDEOGRAPHY</span>
+  <ul className="celebration-list">
+  <li>• SAVE-THE-DATE</li>
+  <li>• VIDEOGRAPHY</li>
+  <li>• WEDDINGS</li>
+  <li>• PHOTOGRAPHY</li>
+  <li>• PRE-WEDDING SHOOTS</li>
+  <li>• EVENTS</li>
+</ul>
 
-        <span>WEDDINGS</span>
-
-        <span>PHOTOGRAPHY</span>
-
-        <span>PRE-WEDDING SHOOTS</span>
-
-        <span>EVENTS</span>
-
-      </div>
+</div>
 
       <div className="celebration-buttons">
 
