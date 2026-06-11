@@ -108,31 +108,27 @@
   }
 }
 
-/* MOBILE */
 @media (max-width: 600px) {
 
   .celebration {
     padding: 25px 5%;
   }
 
-  /* TITLE */
   .celebration h2 {
     font-size: 1.6rem;
     letter-spacing: 1px;
     margin-bottom: 10px;
   }
 
-  /* SUB TEXT */
   .celebration-text {
     font-size: 1rem;
     padding-left: 0;
     margin-bottom: 25px;
   }
 
-  /* GRID FIX */
   .celebration-list {
     grid-template-columns: 1fr;
-    justify-items: center;   /* KEY FIX */
+    justify-items: center;
     text-align: center;
   }
 
@@ -140,9 +136,8 @@
     justify-content: center !important;
     text-align: center;
   }
-}
 
-  /* BUTTONS */
+  /* BUTTONS (MOVED INSIDE MEDIA QUERY) */
   .celebration-buttons {
     flex-direction: column;
     align-items: center;
