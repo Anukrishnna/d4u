@@ -5,80 +5,123 @@ import { quoteLink } from "../utils/contactInfo";
 function Pricing() {
   const [activeIndex, setActiveIndex] = useState(null);
 
-  const packages = [
-    {
-      title: "Brand Identity",
-      price: "₹12,000+",
-      includes: [
-        "Logo Design",
-        "Color Palette",
-        "Typography Selection",
-        "Brand Guidelines",
-        "Social Media Assets",
-        "Mockups"
-      ],
-      bestFor: ""
-    },
-    {
-      title: "Complete Branding",
-      price: "₹35,000+",
-      includes: [
-        "Full Brand Identity",
-        "Brand Book",
-        "Packaging Design",
-        "Business Stationery",
-        "Brand Strategy",
-        "Marketing Direction"
-      ],
-      bestFor: "FMCG brands, cafés, restaurants, product launches."
-    },
-    {
-      title: "Social Media Management",
-      price: "₹13,000 / month",
-      includes: [
-        "Posts Creation",
-        "Reels",
-        "Content Planning",
-        "Caption Writing",
-        "Page Management"
-      ],
-      bestFor: "Businesses wanting a consistent online presence."
-    },
-    {
-      title: "Marketing Packages",
-      price: "₹20,000 / month",
-      includes: [
-        "Content Shoot",
-        "Ads Creatives",
-        "Reels + Posts",
-        "Social Media Handling"
-      ],
-      bestFor: "Cafés, restaurants, FMCG brands, local businesses."
-    },
-    {
-      title: "Launch Package",
-      price: "₹40,000+",
-      includes: [
-        "Brand Setup",
-        "Launch Campaign",
-        "Content Shoot",
-        "Ad Setup"
-      ],
-      bestFor: "New cafés, restaurants, startups, FMCG launches."
-    },
-    {
-      title: "Growth Solution",
-      price: "₹85,000+",
-      includes: [
-        "Full Branding",
-        "Ads Management",
-        "Website Design",
-        "SEO Setup",
-        "Growth Strategy"
-      ],
-      bestFor: "Businesses looking to scale aggressively."
-    }
-  ];
+const packages = [
+  {
+    title: "STARTER BRAND PACKAGE",
+    price: "₹12,000",
+    includes: [
+      "Logo Design",
+      "Color Palette",
+      "Typography Selection",
+      "Basic Brand Guidelines",
+      "3 Mockups",
+      "Social Media Profile Setup Assets"
+    ],
+    bestFor: "Small businesses, startups, local shops."
+  },
+
+  {
+    title: "BRAND IDENTITY PACKAGE",
+    price: "₹25,000",
+    includes: [
+      "Everything in Starter Package",
+      "Brand Strategy",
+      "Brand Book",
+      "Stationery Design",
+      "Social Media Kit",
+      "Menu Design / Packaging Design",
+      "Brand Consultation",
+      "Social Media Management",
+      "8 Posts",
+      "2 Reels"
+    ],
+    bestFor: "Cafes, FMCG brands, restaurants."
+  },
+
+  {
+    title: "COMPLETE BRANDING PACKAGE",
+    price: "₹35,000",
+    includes: [
+      "Everything in Brand Identity Package",
+      "Advanced Packaging Design",
+      "Brand Pattern System",
+      "Marketing Direction",
+      "Launch Strategy",
+      "Website Wireframe",
+      "Premium Mockups"
+    ],
+    bestFor: "Serious brands planning long-term growth."
+  },
+
+  {
+    title: "DIGITAL GROWTH PACKAGE",
+    price: "₹20,000 / month",
+    includes: [
+      "Social Media Management",
+      "8 Posts",
+      "4 Reels",
+      "Content Planning",
+      "Caption Writing",
+      "Ad Creatives",
+      "Monthly Report",
+      "Ads Budget Separate"
+    ],
+    bestFor: "Existing businesses wanting growth."
+  },
+
+  {
+    title: "LAUNCH & GROWTH PACKAGE",
+    price: "₹45,000+",
+    includes: [
+      "Brand Identity Package",
+      "Influencer Collaboration",
+      "Instagram Setup",
+      "Facebook Setup",
+      "Google Business Profile Setup",
+      "SEO Setup",
+      "6 Posts",
+      "4 Reels",
+      "Content Shoot",
+      "Ad Creatives",
+      "Meta Ads Setup",
+      "Google Ads Setup",
+      "Launch Campaign Support",
+      "Ads Budget Separate"
+    ],
+    bestFor: "New Cafes, Restaurants, FMCG Brands."
+  },
+
+  {
+    title: "GROWTH PARTNER PROGRAM",
+    price: "₹85,000+",
+    includes: [
+      "Complete Branding",
+      "Website Design",
+      "Meta Ads",
+      "Google Ads",
+      "SEO",
+      "Social Media Management",
+      "Content Production",
+      "Influencer Collaboration",
+      "Business Consulting",
+      "Monthly Strategy Meetings"
+    ],
+    bestFor: "Businesses looking to scale aggressively."
+  },
+
+  {
+    title: "BUSINESS WEBSITE PACKAGE",
+    price: "₹18,000+",
+    includes: [
+      "Responsive Website",
+      "Contact Form",
+      "WhatsApp Integration",
+      "Basic SEO",
+      "Hosting Guidance"
+    ],
+    bestFor: "Businesses needing a professional online presence."
+  }
+];
 
   const handleToggle = (index) => {
     if (window.innerWidth <= 768) {

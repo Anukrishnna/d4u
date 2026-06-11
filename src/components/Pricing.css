@@ -44,22 +44,23 @@ gap:30px;
   cursor:pointer;
   position:relative;
 
-  transition:all .35s ease;
+  transition:all .65s ease;
 
-  height:220px; /* compact initial */
+  height:240px; 
   overflow:hidden;
 }
 
 /* hover expand (desktop) */
 .pricing-card:hover{
-  height:420px;
+  height:auto;
+  min-height:240px;
   transform:translateY(-10px);
   border-color:rgba(242,197,19,.4);
 }
 
 /* title */
 .pricing-card h3{
-font-size:2.1rem;
+font-size:1.3rem;
 margin-bottom:10px;
 }
 
@@ -72,7 +73,7 @@ margin-bottom:10px;
 .price{
 display:block;
 font-family:'Oswald';
-font-size:2.8rem;
+font-size:2.5rem;
 color:var(--yellow);
 margin-bottom:15px;
 }
@@ -122,9 +123,20 @@ font-weight:500;
 line-height:1.5;
 }
 
-/* =========================
-   MOBILE
-========================= */
+.custom-pack{
+    text-align: center;
+    margin-bottom: -15px;
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.custom-pack span{
+    color: var(--yellow);
+    font-size: clamp(1.5rem, 5vw, 2.2rem);
+    font-family:'Oswald';
+    font-weight:500;
+    padding-left: 10px;
+}
+
 
 @media(max-width:1000px){
 .pricing-grid{
@@ -154,7 +166,7 @@ grid-template-columns:repeat(2,1fr);
   }
 
   .pricing-card.open{
-    max-height:600px;
+    max-height:680px;
   }
 
   .pricing-card.open .includes{
@@ -169,7 +181,7 @@ grid-template-columns:repeat(2,1fr);
   }
 
   .pricing-card h3{
-    font-size:clamp(1.7rem, 5vw, 1.9rem);
+    font-size:clamp(1.3rem, 5vw, 1.9rem);
   }
 
   .start{
@@ -197,27 +209,20 @@ grid-template-columns:repeat(2,1fr);
     display:none;
   }
 
-  /* custom pack */
-  .custom-pack{
-    margin:auto;
+ 
+.custom-pack{
+    padding:5px 0;
     text-align:center;
-    padding:16px 12px;
-    font-size:clamp(0.9rem, 3vw, 1.1rem);
-  }
-
-  .custom-pack span{
-    color:var(--yellow);
-    font-size:clamp(0.95rem, 3.5vw, 1.1rem);
-  }
+    font-size: clamp(1.0rem, 4vw, 1.5rem);
 }
 
+.custom-pack span{
+    color:var(--yellow);
+    font-size: clamp(1.2rem, 4vw, 2.2rem);
+    
+}
+}
 
-
-
-
-
-
-/* quick services */
 
 .other-services{
 margin:40px auto 0;
@@ -269,7 +274,7 @@ flex-wrap:wrap;
 
 .quick-service span{
 
-font-size:clamp(0.6rem, 4.5vw, 1.5rem);
+font-size: clamp(1.2rem, 3vw, 1.5rem);
 
 color:#d8d8d8;
 
@@ -351,13 +356,3 @@ box-shadow:0 12px 30px rgba(242,197,19,.2);
 
 }
 
-.custom-pack{
-    margin: auto;
-    text-align: center;
-    padding: 25px;
-    margin-bottom: -15px;
-}
-
-.custom-pack span{
-    color: var(--yellow);
-}
