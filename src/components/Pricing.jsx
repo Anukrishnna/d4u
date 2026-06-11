@@ -32,8 +32,6 @@ const packages = [
       "Menu Design / Packaging Design",
       "Brand Consultation",
       "Social Media Management",
-      "8 Posts",
-      "2 Reels"
     ],
     bestFor: "Cafes, FMCG brands, restaurants."
   },
@@ -63,7 +61,6 @@ const packages = [
       "Content Planning",
       "Caption Writing",
       "Ad Creatives",
-      "Monthly Report",
       "Ads Budget Separate"
     ],
     bestFor: "Existing businesses wanting growth."
@@ -79,13 +76,10 @@ const packages = [
       "Facebook Setup",
       "Google Business Profile Setup",
       "SEO Setup",
-      "6 Posts",
-      "4 Reels",
       "Content Shoot",
       "Ad Creatives",
       "Meta Ads Setup",
       "Google Ads Setup",
-      "Launch Campaign Support",
       "Ads Budget Separate"
     ],
     bestFor: "New Cafes, Restaurants, FMCG Brands."
@@ -104,7 +98,6 @@ const packages = [
       "Content Production",
       "Influencer Collaboration",
       "Business Consulting",
-      "Monthly Strategy Meetings"
     ],
     bestFor: "Businesses looking to scale aggressively."
   },
