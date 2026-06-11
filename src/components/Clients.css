@@ -111,24 +111,18 @@ color: var(--yellow);
 
 }
 
-.clients-sub{
+.clients-sub {
+  font-family: 'Oswald';
+  font-size: clamp(1rem, 2.5vw, 1.55rem);
+  line-height: 1.6;
+  letter-spacing: 1px;
+  color: var(--muted);
 
-font-family:'Oswald';
-
-font-size:1.55rem;
-
-line-height:1.5;
-
-letter-spacing: 2px;
-
-color:var(--muted);
-
-text-align: left;
-
-margin-bottom: 80px;
-
-
-
+  text-align: left;
+  margin-bottom: 80px;
+  max-width: 800px;
+  margin-left: 0;
+  margin-right: auto;
 }
 
 
@@ -180,4 +174,12 @@ font-size:1rem;
 
 }
 
+}
+
+@media (max-width: 600px) {
+  .clients-sub {
+    font-size: 1rem;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+  }
 }
