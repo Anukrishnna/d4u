@@ -4,7 +4,7 @@ width:min(92%,1400px);
 
 margin:auto;
 
-padding:50px 0;
+padding:10px 0;
 }
 
 
@@ -153,6 +153,8 @@ color:var(--yellow);
 
 margin-bottom:35px;
 
+text-align: center;
+
 }
 
 .services-bottom p{
@@ -258,7 +260,7 @@ line-height:1.7;
 
 .services-bottom h2{
 
-font-size:2rem;
+font-size:1.3rem;
 
 margin-top: -10px;
 

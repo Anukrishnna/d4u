@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./Pricing.css";
+import { quoteLink } from "../utils/contactInfo";
 
 function Pricing() {
   const [activeIndex, setActiveIndex] = useState(null);
@@ -15,7 +16,8 @@ function Pricing() {
         "Brand Guidelines",
         "Social Media Assets",
         "Mockups"
-      ]
+      ],
+      bestFor: ""
     },
     {
       title: "Complete Branding",
@@ -27,7 +29,8 @@ function Pricing() {
         "Business Stationery",
         "Brand Strategy",
         "Marketing Direction"
-      ]
+      ],
+      bestFor: "FMCG brands, cafés, restaurants, product launches."
     },
     {
       title: "Social Media Management",
@@ -38,7 +41,8 @@ function Pricing() {
         "Content Planning",
         "Caption Writing",
         "Page Management"
-      ]
+      ],
+      bestFor: "Businesses wanting a consistent online presence."
     },
     {
       title: "Marketing Packages",
@@ -48,7 +52,8 @@ function Pricing() {
         "Ads Creatives",
         "Reels + Posts",
         "Social Media Handling"
-      ]
+      ],
+      bestFor: "Cafés, restaurants, FMCG brands, local businesses."
     },
     {
       title: "Launch Package",
@@ -58,7 +63,8 @@ function Pricing() {
         "Launch Campaign",
         "Content Shoot",
         "Ad Setup"
-      ]
+      ],
+      bestFor: "New cafés, restaurants, startups, FMCG launches."
     },
     {
       title: "Growth Solution",
@@ -69,7 +75,8 @@ function Pricing() {
         "Website Design",
         "SEO Setup",
         "Growth Strategy"
-      ]
+      ],
+      bestFor: "Businesses looking to scale aggressively."
     }
   ];
 
@@ -98,27 +105,98 @@ function Pricing() {
           >
 
             <h3>{item.title}</h3>
+             <p className="start">Starting from</p>
 
-            <p className="start">Starting from</p>
-
-            <span className="price">{item.price}</span>
+            <p className="price">{item.price}</p>
 
             <div className="includes">
               <h4>Includes</h4>
+
               <ul>
                 {item.includes.map((inc, index) => (
                   <li key={index}>{inc}</li>
                 ))}
+
+                {item.bestFor && (
+                  <li className="best-for">
+                    Best for: {item.bestFor}
+                  </li>
+                )}
               </ul>
+              </div>
+            </div>
+            ))}
             </div>
 
-          </div>
-        ))}
+
+
+<div className="other-services">
+
+  
+  <div className="quick-title">
+    OTHER SERVICES
+  </div>
+<div className="quick-strip">
+
+
+  <div className="quick-service">
+
+    <span>
+      Logo Design
+    </span>
+
+    <strong>
+      ₹6,000
+    </strong>
+
+  </div>
+
+  <div className="strip-divider">
+    |
+  </div>
+
+  <div className="quick-service">
+
+    <span>
+      Social Media Poster
+    </span>
+
+    <strong>
+      ₹450
+    </strong>
+
+  </div>
+</div>
+<div className="custom-pack">Custom Package design : Starting from
+  <span>  ₹1500</span>
+</div>
+</div>
+
+
+      <div className="pricing-bottom">
+
+        <p>
+
+          Every project is customized based on business goals, scope and requirements.
+
+        </p>
+        <a
+  href={quoteLink()}
+  target="_blank"
+  rel="noreferrer"
+  className="quote-btn"
+>
+
+  Get Your Quote →
+
+</a>
 
       </div>
 
     </section>
+
   );
+
 }
 
 export default Pricing;
