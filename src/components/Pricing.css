@@ -35,17 +35,19 @@ gap:30px;
 
 /* CARD */
 .pricing-card{
-background:#0c0c0c;
-border:1px solid var(--border);
-border-radius:30px;
-padding:40px;
-cursor:pointer;
-position:relative;
-overflow:hidden;
-transition:all .35s ease;
-height:220px; /* collapsed */
-}
+  background:#0c0c0c;
+  border:1px solid var(--border);
+  border-radius:30px;
 
+  padding:28px 30px;   /* reduced from 40px */
+  cursor:pointer;
+  position:relative;
+  overflow:hidden;
+
+  transition:all .35s ease;
+
+  height:220px;        /* keep your collapse */
+}
 /* hover expand */
 .pricing-card:hover{
 height:420px;
@@ -121,17 +123,43 @@ grid-template-columns:repeat(2,1fr);
 }
 
 @media(max-width:768px){
-.pricing-grid{
-grid-template-columns:1fr;
-}
 
-.pricing-card{
-height:auto;
-}
+  .pricing-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
 
-.includes{
-opacity:1;
-transform:none;
-pointer-events:auto;
-}
+  /* compact card */
+  .pricing-card{
+    padding:22px 20px;
+    max-height:220px;
+    overflow:hidden;
+    transition:all .4s ease;
+  }
+
+  /* includes hidden by default */
+  .includes{
+    opacity:0;
+    max-height:0;
+    overflow:hidden;
+    transform:translateY(10px);
+    transition:all .4s ease;
+  }
+
+  /* OPEN STATE (controlled by React click) */
+  .pricing-card.open{
+    max-height:600px;
+  }
+
+  .pricing-card.open .includes{
+    opacity:1;
+    max-height:400px;
+    transform:translateY(0);
+    margin-top:10px;
+  }
+
+  /* optional: disable hover effects on mobile */
+  .pricing-card:hover{
+    transform:none;
+  }
 }

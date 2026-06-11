@@ -1,6 +1,9 @@
+import { useState } from "react";
 import "./Pricing.css";
 
 function Pricing() {
+  const [activeIndex, setActiveIndex] = useState(null);
+
   const packages = [
     {
       title: "Brand Identity",
@@ -70,6 +73,12 @@ function Pricing() {
     }
   ];
 
+  const handleToggle = (index) => {
+    if (window.innerWidth <= 768) {
+      setActiveIndex(activeIndex === index ? null : index);
+    }
+  };
+
   return (
     <section className="pricing">
 
@@ -82,7 +91,11 @@ function Pricing() {
       <div className="pricing-grid">
 
         {packages.map((item, i) => (
-          <div className="pricing-card" key={i}>
+          <div
+            className={`pricing-card ${activeIndex === i ? "open" : ""}`}
+            key={i}
+            onClick={() => handleToggle(i)}
+          >
 
             <h3>{item.title}</h3>
 
@@ -90,7 +103,6 @@ function Pricing() {
 
             <span className="price">{item.price}</span>
 
-            {/* hidden content */}
             <div className="includes">
               <h4>Includes</h4>
               <ul>
