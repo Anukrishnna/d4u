@@ -87,7 +87,7 @@
   color: var(--yellow);
 }
 
-/* TABLET */
+
 @media (max-width: 900px) {
   .celebration {
     padding: 45px 6%;
@@ -114,30 +114,41 @@
     padding: 25px 5%;
   }
 
+ 
   .celebration h2 {
-    font-size: 1.6rem;
-    letter-spacing: 1px;
-    margin-bottom: 10px;
+    font-size: 2.4rem;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
   }
 
+ 
   .celebration-text {
     font-size: 1rem;
     padding-left: 0;
     margin-bottom: 25px;
   }
 
+ 
   .celebration-list {
     grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
+    
+    justify-items: start;
+    text-align: left;
+
+    font-size: 1.2rem;
+    row-gap: 18px;
+    column-gap: 0;
+    padding-left: clamp(25px, 8vw, 80px);
   }
 
   .celebration-list li {
-    justify-content: center !important;
-    text-align: center;
+    justify-content: flex-start !important;
+    padding-left: clamp(60px, 8vw, 120px);
+    text-align: left;
+    white-space: normal;
   }
 
-  /* BUTTONS (MOVED INSIDE MEDIA QUERY) */
+  /* BUTTONS */
   .celebration-buttons {
     flex-direction: column;
     align-items: center;

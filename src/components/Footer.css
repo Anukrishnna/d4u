@@ -128,10 +128,16 @@ padding:25px 0 40px;
 }
 
 .footer-top p {
-    font-size: 0.95rem;
-    line-height: 1.6;
-  }
-
+  margin: 20px auto;
+  padding: 0 18px; 
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: justify;
+  max-width: 100%;
+  text-justify: inter-word;
+  word-spacing: 1px;
+  hyphens: auto;
+}
 
 .footer-links{
 

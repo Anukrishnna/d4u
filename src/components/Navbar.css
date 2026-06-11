@@ -58,7 +58,7 @@ white-space:nowrap;
 
 line-height:1;
 
-color:white;
+color:var(--yellow);
 
 }
 

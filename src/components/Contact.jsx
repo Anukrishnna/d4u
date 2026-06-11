@@ -34,15 +34,6 @@ function Contact() {
 
       <div className="contact-content">
 
-        <div className="contacts-top">
-
-        <h2>
-
-          LET'S BUILD A BRAND THAT WINS 
-
-        </h2>
-
-        </div>
 
         <h2>
 
@@ -56,12 +47,14 @@ function Contact() {
 
         </p>
 
+        <div className="contact-to">
+
         <p className="phone">
 
           Ph: +91 88484 70350
 
         </p>
-
+        <span>|</span>
         <a
           href={emailLink()}
           className="contact-email"
@@ -71,6 +64,7 @@ function Contact() {
           
 
         </a>
+        </div>
 
         <div className="contact-icons">
 

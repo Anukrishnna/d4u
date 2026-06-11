@@ -46,15 +46,6 @@ function D4UCelebration() {
 
         </a>
 
-        <a
-          href={`tel:${PHONE_NUMBER}`}
-          className="call-btn"
-        >
-
-          Call Us
-
-        </a>
-
       </div>
 
     </section>
