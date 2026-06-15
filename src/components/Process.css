@@ -1,280 +1,156 @@
 .process{
-
-width:min(92%,1400px);
-
-margin:auto;
-
-padding:70px 0;
-
+  width:min(92%,1400px);
+  margin:auto;
+  padding:70px 0;
 }
 
-
-/* HEADING */
-
 .process-heading{
-
-display:flex;
-
-align-items:center;
-
-margin-bottom:80px;
-
+  display:flex;
+  align-items:center;
+  margin-bottom:80px;
 }
 
 .heading-line{
-
-flex:1;
-
-height:1px;
-
-background:rgba(242,197,19,.2);
-
+  flex:1;
+  height:1px;
+  background:rgba(242,197,19,.2);
 }
 
 .heading-box{
-
-padding:18px 60px;
-
-border:1px solid rgba(242,197,19,.35);
-
-border-radius:50px;
-
-font-family:'Oswald';
-
-font-size:clamp(1.3rem,2vw,2.2rem);
-
-letter-spacing:5px;
-
-background:#0c0c0c;
-
+  padding:18px 60px;
+  border:1px solid rgba(242,197,19,.35);
+  border-radius:50px;
+  font-family:'Oswald';
+  font-size:clamp(1.3rem,2vw,2.2rem);
+  letter-spacing:5px;
+  background:#0c0c0c;
 }
-
-
-/* PROCESS BOX */
 
 .process-box{
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-flex-wrap:wrap;
-
-gap:35px;
-
-padding:40px 70px;
-
-border:1px solid rgba(242,197,19,.25);
-
-border-radius:25px;
-
-background:#0c0c0c;
-
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:35px;
+  padding:40px 70px;
+  border:1px solid rgba(242,197,19,.25);
+  border-radius:25px;
+  background:#0c0c0c;
 }
-
 
 .process-group{
-
-display:flex;
-
-align-items:center;
-
-gap:35px;
-
+  display:flex;
+  align-items:center;
+  gap:35px;
 }
 
-
-/* PROCESS TITLE */
-
 .process-item{
-
-font-family:'Oswald';
-
-font-size:clamp(1.2rem,2vw,1.8rem);
-
-letter-spacing:3px;
-
-color:#888;
-
-cursor:pointer;
-
-transition:.3s;
-
+  font-family:'Oswald';
+  font-size:clamp(1.2rem,2vw,1.8rem);
+  letter-spacing:3px;
+  color:#888;
+  cursor:pointer;
+  transition:.3s;
 }
 
 .process-item:hover{
-
-color:var(--yellow);
-
+  color:var(--yellow);
 }
 
 .process-item.active{
-
-color:var(--yellow);
-
+  color:var(--yellow);
 }
-
-
-/* DIVIDER */
 
 .process-divider{
-
-font-size:1.8rem;
-
-color:rgba(242,197,19,.4);
-
-font-weight:300;
-
+  font-size:1.8rem;
+  color:rgba(242,197,19,.4);
+  font-weight:300;
 }
 
-
-/* DESCRIPTION */
-
 .process-description{
-
-max-width:850px;
-
-margin:50px auto 0;
-
-min-height:80px;
-
-display:flex;
-
-justify-content:center;
-
-align-items:center;
-
-
+  max-width:850px;
+  margin:50px auto 0;
+  min-height:80px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
 }
 
 .process-description p{
-
-font-size:1.1rem;
-
-line-height:1.9;
-
-text-align:center;
-
-color:#d8d8d8;
-
-animation:fade .3s ease;
-
+  font-size:1.1rem;
+  line-height:1.9;
+  text-align:center;
+  color:#d8d8d8;
+  animation:fade .3s ease;
 }
-
 
 @keyframes fade{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
 
-from{
-
-opacity:0;
-
-transform:translateY(10px);
-
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
 }
-
-to{
-
-opacity:1;
-
-transform:translateY(0);
-
-}
-
-}
-
-
-/* TABLET */
 
 @media(max-width:900px){
+  .process{
+    padding:100px 0;
+  }
 
-.process{
+  .process-box{
+    padding:35px;
+    gap:25px;
+  }
 
-padding:100px 0;
+  .process-group{
+    gap:25px;
+  }
 
+  .process-item{
+    font-size:1rem;
+    letter-spacing:2px;
+  }
+
+  .process-divider{
+    font-size:1.3rem;
+  }
+
+  .process-description{
+    margin-top:40px;
+  }
+
+  .process-description p{
+    font-size:1rem;
+  }
 }
-
-.process-box{
-
-padding:35px;
-
-gap:25px;
-
-}
-
-.process-group{
-
-gap:25px;
-
-}
-
-.process-item{
-
-font-size:1rem;
-
-letter-spacing:2px;
-
-}
-
-.process-divider{
-
-font-size:1.3rem;
-
-}
-
-.process-description{
-
-margin-top:40px;
-
-}
-
-.process-description p{
-
-font-size:1rem;
-
-}
-
-}
-
-
-/* MOBILE */
 
 @media(max-width:600px){
+  .process{
+    margin:-80px auto -50px;
+  }
 
-.process{
-    margin: -80px auto -50px;
-}
+  .process-box{
+    padding:30px 20px;
+    gap:18px;
+  }
 
-.process-box{
+  .process-group{
+    gap:18px;
+  }
 
-padding:30px 20px;
-gap:18px;
+  .process-item{
+    font-size:.95rem;
+  }
 
-}
+  .process-divider{
+    font-size:1.1rem;
+  }
 
-.process-group{
-
-gap:18px;
-
-}
-
-.process-item{
-
-font-size:.95rem;
-
-}
-
-.process-divider{
-
-font-size:1.1rem;
-
-}
-
-.process-description{
-
-min-height:100px;
-
-}
-
+  .process-description{
+    min-height:100px;
+  }
 }

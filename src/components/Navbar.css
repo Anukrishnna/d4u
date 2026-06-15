@@ -1,241 +1,134 @@
 .navbar{
-
-width:min(92%,1400px);
-
-margin:auto;
-
-padding:10px 0 10px;
-
-display:flex;
-
-justify-content:space-between;
-
-align-items:center;
-
-position:relative;
-
+  width:min(92%,1400px);
+  margin:auto;
+  padding:10px 0 10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:relative;
 }
 
-/* ---------- LOGO ---------- */
-
 .logo{
-
-cursor:pointer;
-
-z-index:2;
-
+  cursor:pointer;
+  z-index:2;
 }
 
 .logo img{
-
-width:180px;
-
-display:block;
-
+  width:180px;
+  display:block;
 }
-
-/* ---------- CENTER TITLE ---------- */
 
 .brand-name{
-
-position:absolute;
-
-left:50%;
-
-top:50%;
-
-transform:translate(-50%,-50%);
-
-font-family:'Oswald';
-
-font-size:clamp(3rem,7vw,6rem);
-
-font-weight:700;
-
-letter-spacing:8px;
-
-white-space:nowrap;
-
-line-height:1;
-
-color:var(--yellow);
-
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  font-family:'Oswald';
+  font-size:clamp(3rem,7vw,6rem);
+  font-weight:700;
+  letter-spacing:8px;
+  white-space:nowrap;
+  line-height:1;
+  color:var(--yellow);
 }
 
-/* ---------- MENU ---------- */
-
 .menu-wrapper{
-
-position:relative;
-
-z-index:2;
-
+  position:relative;
+  z-index:2;
 }
 
 .menu-btn{
-
-background:none;
-
-border:none;
-
-color:white;
-
-font-size:2.2rem;
-
-cursor:pointer;
-
-transition:.3s;
-
+  background:none;
+  border:none;
+  color:white;
+  font-size:2.2rem;
+  cursor:pointer;
+  transition:.3s;
 }
 
 .menu-btn:hover{
-
-color:var(--yellow);
-
+  color:var(--yellow);
 }
 
-/* ---------- DROPDOWN ---------- */
-
 .dropdown-menu{
-
-position:absolute;
-
-top:110%;
-
-right:0;
-
-width:220px;
-
-background:#111;
-
-border:1px solid var(--border);
-
-display:flex;
-
-flex-direction:column;
-
-border-radius:16px;
-
-overflow:hidden;
-
-opacity:0;
-
-pointer-events:none;
-
-transform:translateY(-10px);
-
-transition:.3s;
-
-box-shadow:0 10px 40px rgba(0,0,0,.4);
-
+  position:absolute;
+  top:110%;
+  right:0;
+  width:220px;
+  background:#111;
+  border:1px solid var(--border);
+  display:flex;
+  flex-direction:column;
+  border-radius:16px;
+  overflow:hidden;
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(-10px);
+  transition:.3s;
+  box-shadow:0 10px 40px rgba(0,0,0,.4);
 }
 
 .dropdown-menu.active{
-
-opacity:1;
-
-pointer-events:auto;
-
-transform:translateY(0);
-
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0);
 }
 
 .dropdown-menu button{
-
-background:none;
-
-border:none;
-
-color:#bdbdbd;
-
-padding:18px 25px;
-
-text-align:left;
-
-font-size:1rem;
-
-cursor:pointer;
-
-transition:.3s;
-
+  background:none;
+  border:none;
+  color:#bdbdbd;
+  padding:18px 25px;
+  text-align:left;
+  font-size:1rem;
+  cursor:pointer;
+  transition:.3s;
 }
 
 .dropdown-menu button:hover{
-
-background:#181818;
-
-color:var(--yellow);
-
+  background:#181818;
+  color:var(--yellow);
 }
-
-/* ---------- TABLET ---------- */
 
 @media(max-width:900px){
+  .logo img{
+    width:130px;
+  }
 
-.logo img{
+  .brand-name{
+    font-size:clamp(2rem,6vw,4rem);
+    letter-spacing:4px;
+  }
 
-width:130px;
-
+  .menu-btn{
+    font-size:2rem;
+  }
 }
-
-.brand-name{
-
-font-size:clamp(2rem,6vw,4rem);
-
-letter-spacing:4px;
-
-}
-
-.menu-btn{
-
-font-size:2rem;
-
-}
-
-}
-
-/* ---------- MOBILE ---------- */
 
 @media(max-width:600px){
+  .navbar{
+    padding:20px 0;
+  }
 
-.navbar{
+  .logo img{
+    width:90px;
+  }
 
-padding:20px 0;
+  .brand-name{
+    font-size:1.5rem;
+    letter-spacing:2px;
+  }
 
-}
+  .menu-btn{
+    font-size:1.8rem;
+  }
 
-.logo img{
+  .dropdown-menu{
+    width:180px;
+  }
 
-width:90px;
-
-}
-
-.brand-name{
-
-font-size:1.5rem;
-
-letter-spacing:2px;
-
-}
-
-.menu-btn{
-
-font-size:1.8rem;
-
-}
-
-.dropdown-menu{
-
-width:180px;
-
-}
-
-.dropdown-menu button{
-
-padding:16px 20px;
-
-font-size:.95rem;
-
-}
-
+  .dropdown-menu button{
+    padding:16px 20px;
+    font-size:.95rem;
+  }
 }

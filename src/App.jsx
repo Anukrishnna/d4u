@@ -3,14 +3,12 @@ import Lenis from "lenis";
 
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Marquee from "./components/WhyD4u";
 import Services from "./components/Services";
 import About from "./components/About";
 import Process from "./components/Process";
 import Pricing from "./components/Pricing";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import Works from "./components/Works";
 import Clients from "./components/Clients";
 import WhyChoose from "./components/WhyD4u";
 import D4UCelebration from "./components/D4UCelebration";
@@ -70,9 +68,7 @@ useEffect(() => {
 
         <Process />
 
-        <Clients setShowWorks={setShowWorks} />
-
-        {showWorks && <Works />}
+        <Clients  />
 
         <Pricing />
 

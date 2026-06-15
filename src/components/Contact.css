@@ -1,220 +1,133 @@
 .contact{
-
-width:min(92%,1400px);
-
-margin:auto;
-
-padding:70px 0;
-
+  width:min(92%,1400px);
+  margin:auto;
+  padding:70px 0;
 }
 
 .contact-heading{
-
-display:flex;
-
-align-items:center;
-
-margin-bottom:60px;
-
+  display:flex;
+  align-items:center;
+  margin-bottom:60px;
 }
 
 .heading-line{
-
-flex:1;
-
-height:1px;
-
-background:rgba(242,197,19,.2);
-
+  flex:1;
+  height:1px;
+  background:rgba(242,197,19,.2);
 }
 
 .heading-box{
-
-padding:18px 60px;
-
-border:1px solid rgba(242,197,19,.35);
-
-border-radius:50px;
-
-font-family:'Oswald';
-
-font-size:clamp(1.3rem,2vw,2rem);
-
-letter-spacing:4px;
-
+  padding:18px 60px;
+  border:1px solid rgba(242,197,19,.35);
+  border-radius:50px;
+  font-family:'Oswald';
+  font-size:clamp(1.3rem,2vw,2rem);
+  letter-spacing:4px;
 }
 
 .contact-content{
-
-display:flex;
-
-flex-direction:column;
-
-align-items:center;
-
-text-align:center;
-
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
 }
 
 .contact-logo{
-
-width:250px;
-
-height:auto;
-
-margin-bottom:35px;
-
+  width:250px;
+  height:auto;
+  margin-bottom:35px;
 }
 
 .contacts-top{
-
-max-width:1000px;
-
-margin:30px 0;
-
-text-align: left;
-
-
-
+  max-width:1000px;
+  margin:30px 0;
+  text-align:left;
 }
 
 .contacts-top h2{
-
-font-family:'Oswald';
-
-font-size:clamp(2.5rem,4vw,4rem);
-
-letter-spacing:4px;
-
-color:var(--yellow);
-
-margin-bottom:55px;
-
+  font-family:'Oswald';
+  font-size:clamp(2.5rem,4vw,4rem);
+  letter-spacing:4px;
+  color:var(--yellow);
+  margin-bottom:55px;
 }
 
 .contact-content h2{
-
-font-family:'Oswald';
-
-font-size:clamp(2rem,5vw,3.5rem);
-
-margin-bottom:15px;
-
+  font-family:'Oswald';
+  font-size:clamp(2rem,5vw,3.5rem);
+  margin-bottom:15px;
 }
 
 .location{
-
-color:#d8d8d8;
-
-font-size:1.1rem;
-
-margin-bottom:12px;
-
+  color:#d8d8d8;
+  font-size:1.1rem;
+  margin-bottom:12px;
 }
 
 .contact-to{
-    display: flex;
-    gap: 30px;
+  display:flex;
+  gap:30px;
 }
 
 .phone{
-
-font-size:1.1rem;
-
-margin-bottom:15px;
-
+  font-size:1.1rem;
+  margin-bottom:15px;
 }
 
 .contact-email{
-
-color:var(--yellow);
-
-font-size:1.1rem;
-
-text-decoration:none;
-
-margin-bottom:35px;
-
-transition:.3s;
-color: #d8d8d8;
-
+  color:var(--yellow);
+  font-size:1.1rem;
+  text-decoration:none;
+  margin-bottom:35px;
+  transition:.3s;
+  color:#d8d8d8;
 }
 
 .contact-email:hover{
-
-opacity:.8;
-
+  opacity:.8;
 }
 
 .contact-icons{
-
-display:flex;
-
-align-items:center;
-
-gap:22px;
-
-font-size:1.8rem;
-
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-size:1.8rem;
 }
 
 .contact-icons span{
-
-color:#555;
-
-font-size:1.2rem;
-
+  color:#555;
+  font-size:1.2rem;
 }
 
-
-/* Brand Colors */
-
 .mail-icon{
-
-color:#EA4335;
-
-transition:.3s;
-
+  color:#EA4335;
+  transition:.3s;
 }
 
 .whatsapp-icon{
-
-color:#25D366;
-
-transition:.3s;
-
+  color:#25D366;
+  transition:.3s;
 }
 
 .instagram-icon{
-
-color:#E1306C;
-
-transition:.3s;
-
+  color:#E1306C;
+  transition:.3s;
 }
 
 .contact-icons a:hover{
-
-transform:translateY(-4px) scale(1.1);
-
+  transform:translateY(-4px) scale(1.1);
 }
-
-
-/* Tablet */
 
 @media(max-width:768px){
-
-.contact{
-
-padding:50px 0;
-
-}
+  .contact{
+    padding:50px 0;
+  }
 
   .contact-to{
     display:flex;
     flex-direction:column;
     gap:5px;
-    margin-bottom: 15px;
+    margin-bottom:15px;
   }
 
   .contact-to > *{
@@ -227,48 +140,28 @@ padding:50px 0;
     display:none;
   }
 
+  .heading-box{
+    padding:15px 35px;
+  }
 
-.heading-box{
+  .contact-logo{
+    width:120px;
+  }
 
-padding:15px 35px;
-
+  .contact-icons{
+    font-size:1.6rem;
+    gap:18px;
+    margin-bottom:0;
+  }
 }
-
-.contact-logo{
-
-width:120px;
-
-}
-
-.contact-icons{
-
-font-size:1.6rem;
-
-gap:18px;
-
-margin-bottom: 0;
-}
-
-}
-
-
-/* Mobile */
 
 @media(max-width:500px){
+  .contact-content h2{
+    font-size:2.2rem;
+  }
 
-
-.contact-content h2{
-
-font-size:2.2rem;
-
-}
-
-.contact-icons{
-
-font-size:1.5rem;
-
-gap:15px;
-
-}
-
+  .contact-icons{
+    font-size:1.5rem;
+    gap:15px;
+  }
 }

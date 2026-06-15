@@ -1,167 +1,146 @@
-.celebration {
-  background: var(--yellow);
-  padding: 25px 8%;
-  color: black;
+.celebration{
+  background:var(--yellow);
+  padding:25px 8%;
+  color:black;
 }
 
-/* TITLE */
-.celebration h2 {
-  font-family: 'Oswald';
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  text-align: center;
-  letter-spacing: 3px;
-  margin-bottom: -10px;
+.celebration h2{
+  font-family:'Oswald';
+  font-size:clamp(2.5rem,5vw,4rem);
+  text-align:center;
+  letter-spacing:3px;
+  margin-bottom:-10px;
 }
 
-/* TEXT + LIST WRAPPER */
-.celebration-section {
-  max-width: 1200px;
-  margin: auto;
+.celebration-section{
+  max-width:1200px;
+  margin:auto;
 }
 
-/* SUB TEXT */
-.celebration-text {
-  text-align: center;
-  font-size: 1.4rem;
-  font-weight: 250;
-  margin-bottom: 60px;
+.celebration-text{
+  text-align:center;
+  font-size:1.4rem;
+  font-weight:250;
+  margin-bottom:60px;
   padding-left:25px;
-  font-family: 'Oswald';
-  color: black;
+  font-family:'Oswald';
+  color:black;
 }
 
-/* GRID LIST */
-.celebration-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  row-gap: 35px;
-  column-gap: 250px;
-
-  font-family: 'Oswald';
-  font-size: 1.9rem;
-  font-weight: 600;
-
-  list-style: disc;
-  padding-left: 20px;
-  max-width: 1200px;
-  margin: auto;
+.celebration-list{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  row-gap:35px;
+  column-gap:250px;
+  font-family:'Oswald';
+  font-size:1.9rem;
+  font-weight:600;
+  list-style:disc;
+  padding-left:20px;
+  max-width:1200px;
+  margin:auto;
 }
 
-/* LIST ITEMS */
-.celebration-list li {
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
+.celebration-list li{
+  display:flex;
+  align-items:center;
+  white-space:nowrap;
 }
 
-/* BUTTONS */
-.celebration-buttons {
-  max-width: 1200px;
-  margin: 55px auto 0;
-
-  display: flex;
-  justify-content: center;
-  gap: 20px;
+.celebration-buttons{
+  max-width:1200px;
+  margin:55px auto 0;
+  display:flex;
+  justify-content:center;
+  gap:20px;
 }
 
-/* BUTTON STYLE */
 .celebration-btn,
-.call-btn {
-  padding: 18px 35px;
-  border: 2px solid black;
-  border-radius: 18px;
-  background: transparent;
-  color: black;
-
-  font-size: 1rem;
-  font-weight: 700;
-  text-decoration: none;
-
-  transition: 0.3s ease;
+.call-btn{
+  padding:18px 35px;
+  border:2px solid black;
+  border-radius:18px;
+  background:transparent;
+  color:black;
+  font-size:1rem;
+  font-weight:700;
+  text-decoration:none;
+  transition:.3s ease;
 }
 
-/* HOVER */
 .celebration-btn:hover,
-.call-btn:hover {
-  background: black;
-  color: var(--yellow);
+.call-btn:hover{
+  background:black;
+  color:var(--yellow);
 }
 
-
-@media (max-width: 900px) {
-  .celebration {
-    padding: 45px 6%;
+@media(max-width:900px){
+  .celebration{
+    padding:45px 6%;
   }
 
-  .celebration-list {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: 25px;
+  .celebration-list{
+    grid-template-columns:repeat(2,1fr);
+    row-gap:25px;
   }
 
-  .celebration-buttons {
-    justify-content: center;
-    flex-wrap: wrap;
+  .celebration-buttons{
+    justify-content:center;
+    flex-wrap:wrap;
   }
 
-  .celebration-list li {
-    justify-content: center !important;
+  .celebration-list li{
+    justify-content:center !important;
   }
 }
 
-@media (max-width: 600px) {
-
-  .celebration {
-    padding: 25px 5%;
+@media(max-width:600px){
+  .celebration{
+    padding:25px 5%;
   }
 
- 
-  .celebration h2 {
-    font-size: 2.4rem;
-    letter-spacing: 2px;
-    margin-bottom: -5px;
+  .celebration h2{
+    font-size:2.4rem;
+    letter-spacing:2px;
+    margin-bottom:-5px;
   }
 
- 
-  .celebration-text {
-    font-size: 1rem;
-    padding-left: 0;
-    margin-bottom: 25px;
+  .celebration-text{
+    font-size:1rem;
+    padding-left:0;
+    margin-bottom:25px;
   }
 
- 
-  .celebration-list {
-    grid-template-columns: 1fr;
-    
-    justify-items: start;
-    text-align: left;
-
-    font-size: 1.2rem;
-    row-gap: 18px;
-    column-gap: 0;
-    padding-left: clamp(25px, 8vw, 80px);
+  .celebration-list{
+    grid-template-columns:1fr;
+    justify-items:start;
+    text-align:left;
+    font-size:1.2rem;
+    row-gap:18px;
+    column-gap:0;
+    padding-left:clamp(25px,8vw,80px);
   }
 
-  .celebration-list li {
-    justify-content: flex-start !important;
-    padding-left: clamp(60px, 8vw, 120px);
-    text-align: left;
-    white-space: normal;
+  .celebration-list li{
+    justify-content:flex-start !important;
+    padding-left:clamp(60px,8vw,120px);
+    text-align:left;
+    white-space:normal;
   }
 
-  /* BUTTONS */
-  .celebration-buttons {
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    margin-top: 35px;
+  .celebration-buttons{
+    flex-direction:column;
+    align-items:center;
+    gap:12px;
+    margin-top:35px;
   }
 
   .celebration-btn,
-  .call-btn {
-    width: 100%;
-    max-width: 300px;
-    font-size: 0.9rem;
-    padding: 14px 18px;
-    text-align: center;
+  .call-btn{
+    width:100%;
+    max-width:300px;
+    font-size:.9rem;
+    padding:14px 18px;
+    text-align:center;
   }
 }
